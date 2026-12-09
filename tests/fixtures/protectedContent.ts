@@ -61,7 +61,7 @@ function hatimTriplets(): ProtectedString[] {
 /** Vol. 2 paragraphs carry "{{fig:<id>}}" markers that the reader replaces with drawn figures, so the rendered
  * text never contains them: fingerprint the text between the markers instead. */
 function vol2Strings(): string[] {
-  const split = (t: string) => t.split(/\{\{fig:[a-z-]+\}\}/).map((x) => x.trim()).filter(Boolean);
+  const split = (t: string) => t.replace(/\*\*/g, '').split(/\{\{fig:[a-z-]+\}\}/).map((x) => x.trim()).filter(Boolean);
   const paras = MasterVol2.VOL2_CHAPTERS.flatMap((c) => [c.title, ...c.blocks.flatMap((b) => [...(b.t === 'term' ? [b.name] : []), ...b.paras])]);
   return [...paras, MasterVol2.VOL2_KEY_INTRO, MasterVol2.VOL2_EDITION_NOTE].flatMap(split);
 }

@@ -3,16 +3,17 @@
 // NO chapter text lives here. The full text is in lib/server/content/masterOfGeomancyVol2.ts
 // (server-only) and is delivered only after an entitlement check (lib/server/contentService.ts).
 //
-// Numbering is the author's own. The printed numbers run 1-7, then 8 twice (houses 1 and 2), then
-// 9-22 for houses 3-16, then 23-26. Do not "fix" it here: use `id` as the key, never `number`.
+// Numbering follows the book: Chapters One to Twenty Six, each number once. House (1) Yussif is a section
+// of Chapter Seven (so it has no number of its own); houses 2 to 16 are Chapters Eight to Twenty Two.
+// Use `id` as the key, never `number`.
 
 export type Vol2ChapterKind = "prose" | "divider" | "house";
 
 export interface MasterVol2ChapterMeta {
   id: string;
-  /** The number printed in the manuscript (not unique: Chapter Eight appears twice). */
-  number: number;
-  /** The printed label, e.g. "Chapter Twenty Two". */
+  /** The printed chapter number, or null for a section inside a chapter (House (1) sits inside Chapter Seven). */
+  number: number | null;
+  /** The printed label, e.g. "Chapter Twenty Two"; empty for a section inside a chapter. */
   label: string;
   title: string;
   kind: Vol2ChapterKind;
@@ -37,7 +38,7 @@ export const MASTER_VOL2_CHAPTER_META: MasterVol2ChapterMeta[] = [
   {"id": "stars-that-follow-each-other", "number": 5, "label": "Chapter Five", "title": "Trackers/Stars That Follow Each Other in a Chart", "kind": "prose", "manuscriptPage": 15},
   {"id": "stars-in-human-form", "number": 6, "label": "Chapter Six", "title": "Each Star and Its Characteristics in Its Human Form/Nature", "kind": "prose", "manuscriptPage": 22},
   {"id": "every-star-in-every-house", "number": 7, "label": "Chapter Seven", "title": "Every Star and Its Meaning in Every House in Geomancy (Izaa Mazala)", "kind": "divider", "manuscriptPage": 31},
-  {"id": "house-1-yussif", "number": 8, "label": "Chapter Eight", "title": "House (1) Yussif and Its Explanation", "kind": "house", "figure": "yussif", "house": 1, "manuscriptPage": 31},
+  {"id": "house-1-yussif", "number": null, "label": "", "title": "House (1) Yussif and Its Explanation", "kind": "house", "figure": "yussif", "house": 1, "manuscriptPage": 31},
   {"id": "house-2-adam", "number": 8, "label": "Chapter Eight", "title": "House (2) Adam and Its Explanation", "kind": "house", "figure": "adam", "house": 2, "manuscriptPage": 36},
   {"id": "house-3-mahadi", "number": 9, "label": "Chapter Nine", "title": "House (3) Mahadi and Its Explanation", "kind": "house", "figure": "mahadi", "house": 3, "manuscriptPage": 42},
   {"id": "house-4-iddris", "number": 10, "label": "Chapter Ten", "title": "House (4) Iddris and Its Explanation", "kind": "house", "figure": "iddris", "house": 4, "manuscriptPage": 48},

@@ -109,19 +109,51 @@ describe('the product', () => {
 });
 
 describe('the manuscript data', () => {
-  it('has the 27 printed chapter entries, in order, matching the public metadata', () => {
+  it('has the 27 chapter entries in order, matching the public metadata', () => {
     expect(VOL2_CHAPTERS).toHaveLength(27);
     expect(VOL2_CHAPTERS.map((c) => c.id)).toEqual(MASTER_VOL2_CHAPTER_META.map((c) => c.id));
     expect(new Set(VOL2_CHAPTERS.map((c) => c.id)).size).toBe(27);
     expect(VOL2_CHAPTERS.map((c) => c.label).slice(0, 8)).toEqual([
-      'Chapter One', 'Chapter Two', 'Chapter Three', 'Chapter Four', 'Chapter Five', 'Chapter Six', 'Chapter Seven', 'Chapter Eight',
+      'Chapter One', 'Chapter Two', 'Chapter Three', 'Chapter Four', 'Chapter Five', 'Chapter Six', 'Chapter Seven', '',
     ]);
     expect(VOL2_CHAPTERS[VOL2_CHAPTERS.length - 1].label).toBe('Chapter Twenty Six');
   });
 
-  it("keeps the author's own numbering: Chapter Eight appears twice (houses 1 and 2)", () => {
-    const eights = VOL2_CHAPTERS.filter((c) => c.number === 8);
-    expect(eights.map((c) => c.house)).toEqual([1, 2]);
+  it('numbers the chapters One to Twenty Six, each number once, with House (1) inside Chapter Seven', () => {
+    const numbered = VOL2_CHAPTERS.filter((c) => c.number !== null).map((c) => c.number);
+    expect(numbered).toEqual(Array.from({ length: 26 }, (_, i) => i + 1));
+    const unnumbered = VOL2_CHAPTERS.filter((c) => c.number === null);
+    expect(unnumbered.map((c) => c.id)).toEqual(['house-1-yussif']);
+    expect(unnumbered[0].label).toBe('');
+    // houses 2 to 16 are Chapters Eight to Twenty Two
+    for (const c of VOL2_CHAPTERS.filter((x) => x.kind === 'house' && x.house! >= 2)) expect(c.number, c.id).toBe(c.house! + 6);
+  });
+
+  it('says so where the manuscript gives no House 15 entry, and numbers the next item 16', () => {
+    const noEntry = VOL2_CHAPTERS.flatMap((c) => c.blocks.filter((b) => b.t === 'aside').map((b) => [c.id, b.paras[0]] as const));
+    expect(noEntry.map(([id]) => id)).toEqual([
+      'house-1-yussif', 'house-2-adam', 'house-3-mahadi', 'house-4-iddris', 'house-7-umar', 'house-8-ayuba', 'house-13-hassan-hussein', 'house-14-yunus',
+    ]);
+    expect(noEntry[0][1]).toBe('House 15 — no entry is given for Yussif in the manuscript.');
+    expect(noEntry[6][1]).toBe('House 15 — no entry is given for Hassan & Hussein in the manuscript.');
+    for (const c of VOL2_CHAPTERS.filter((x) => x.kind === 'house')) {
+      const labels = c.blocks.filter((b) => b.t === 'item').map((b) => (b as { label: string }).label);
+      // every house entry is labelled by its house: 1..16, with 15 absent only where an aside says so
+      const missing15 = !labels.includes('15');
+      expect(missing15, c.id).toBe(c.blocks.some((b) => b.t === 'aside'));
+      expect(labels.every((l, i, a) => i === 0 || Number(l) > Number(a[i - 1])), c.id).toBe(true);
+    }
+    const umar = VOL2_CHAPTERS.find((c) => c.id === 'house-7-umar')!;
+    const last = umar.blocks.filter((b) => b.t === 'item').pop() as { label: string; paras: string[] };
+    expect(last.label).toBe('16');
+    expect(last.paras[0]).toContain('found in h16');
+  });
+
+  it('bolds the lead-in clause of each house entry and of the Back to Sender items', () => {
+    const bolded = (c: (typeof VOL2_CHAPTERS)[number]) =>
+      c.blocks.filter((b) => b.t === 'item' && /\*\*/.test(b.paras[0])).length;
+    expect(VOL2_CHAPTERS.filter((c) => c.kind === 'house').reduce((n, c) => n + bolded(c), 0)).toBe(247);
+    expect(bolded(VOL2_CHAPTERS.find((c) => c.id === 'back-to-sender')!)).toBe(4);
   });
 
   it('has sixteen house chapters, one per star in the Bazdaaho order', () => {
@@ -158,7 +190,8 @@ describe('the manuscript data', () => {
   it('the public metadata carries no chapter text', () => {
     const publicJson = JSON.stringify(MASTER_VOL2_CHAPTER_META);
     for (const meta of listBookChapters(VOL2)) expect(Object.keys(meta)).not.toContain('blocks');
-    for (const c of VOL2_CHAPTERS) for (const b of c.blocks) for (const p of b.paras) {
+    for (const c of VOL2_CHAPTERS) for (const b of c.blocks) for (const raw of b.paras) {
+      const p = raw.replace(/\*\*/g, '').replace(/\{\{fig:[a-z-]+\}\}\s*/g, '');
       if (p.length > 40) expect(publicJson.includes(p.slice(0, 40))).toBe(false);
     }
   });

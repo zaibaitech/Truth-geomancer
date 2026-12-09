@@ -32,8 +32,24 @@ export function InlineFigure({ starId }: { starId: string }) {
   );
 }
 
-/** Text with inline figures. Plain strings stay plain: the manuscript's own spelling is never altered. */
+/** Text with inline figures and "**bold**" runs. The manuscript's own spelling is never altered. */
 export function FigureText({ text }: { text: string }) {
+  return (
+    <>
+      {text.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
+        part.startsWith("**") && part.endsWith("**") ? (
+          <strong key={i} className="font-semibold text-sand-light">
+            <FigureRuns text={part.slice(2, -2)} />
+          </strong>
+        ) : (
+          <FigureRuns key={i} text={part} />
+        ),
+      )}
+    </>
+  );
+}
+
+function FigureRuns({ text }: { text: string }) {
   const parts: (string | { fig: string })[] = [];
   const re = new RegExp(FIG_SOURCE, "g");
   let last = 0;
@@ -64,7 +80,7 @@ function Paras({ paras }: { paras: string[] }) {
 }
 
 export interface Vol2BodyBlock {
-  t: "p" | "item" | "term" | "note";
+  t: "p" | "item" | "term" | "note" | "aside";
   label?: string;
   name?: string;
   fig?: string;
@@ -103,6 +119,13 @@ export function Vol2ChapterBody({ blocks }: { blocks: Vol2BodyBlock[] }) {
               <p className="mb-1 type-label font-semibold uppercase tracking-widest text-clay-light">Note</p>
               <Paras paras={block.paras} />
             </div>
+          );
+        }
+        if (block.t === "aside") {
+          return (
+            <p key={i} className="break-words type-body italic leading-[1.7] text-sand/65">
+              <FigureText text={block.paras.join(" ")} />
+            </p>
           );
         }
         return (

@@ -196,8 +196,8 @@ export default async function BookReaderPage({ params }: { params: { id: string 
                 </section>,
                 ...VOL2_CHAPTERS.map((chapter) => (
                   <section key={chapter.id} id={chapter.id} className="scroll-mt-16">
-                    <div className="mt-12 border-t border-sand/10 pt-8">
-                      <p className="type-label uppercase tracking-widest text-sand/65">{chapter.label}</p>
+                    <div className={chapter.label ? "mt-12 border-t border-sand/10 pt-8" : "mt-8"}>
+                      {chapter.label ? <p className="type-label uppercase tracking-widest text-sand/65">{chapter.label}</p> : null}
                       <div className="flex items-start gap-3">
                         <h2 className="min-w-0 flex-1 font-logo text-xl leading-snug text-sand-light">{chapter.title}</h2>
                         {chapter.figure ? (

@@ -17,10 +17,10 @@ export interface Book {
   released?: boolean;
 }
 
-/** THE release switch for The Master of Geomancy, Vol. 2. While false the book and its product are
- * hidden everywhere and nothing can be bought, read or granted. Flipping it to true is the one edit
- * that releases the book (the product's `active` flag follows it in lib/access/products.ts). */
-export const MASTER_VOL2_RELEASED = false;
+/** THE release switch for The Master of Geomancy, Vol. 2. Released: the book and its product are
+ * live. Setting it back to false hides the book again everywhere and stops new sales and access (the product's
+ * `active` flag follows it in lib/access/products.ts), so existing entitlements would stop granting too. */
+export const MASTER_VOL2_RELEASED = true;
 
 const ALL_BOOKS: Book[] = [
   {

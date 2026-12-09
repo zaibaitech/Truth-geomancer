@@ -16,6 +16,13 @@ type Result =
   | { kind: 'chapter'; key: string; href: string; title: string; subtitle: string }
   | { kind: 'star'; key: string; href: string; title: string; subtitle: string; pattern: (typeof STARS)[number]['pattern'] };
 
+/** "The Master of Geomancy" is the title of two volumes, so a chapter result names the volume too. */
+function bookLabel(bookId: string): string {
+  const book = getBookById(bookId);
+  if (!book) return '';
+  return BOOKS.some((other) => other.id !== book.id && other.title === book.title) ? `${book.title}, ${book.subtitle}` : book.title;
+}
+
 export default function SearchPage() {
   const [query, setQuery] = useState('');
 
@@ -34,7 +41,7 @@ export default function SearchPage() {
         key: `${c.bookId}-${c.id}`,
         href: `/books/${c.bookId}/read#${c.id}`,
         title: c.title,
-        subtitle: `${getBookById(c.bookId)?.title ?? ''}${c.number !== null ? ` · Chapter ${c.number}` : ''}`,
+        subtitle: `${bookLabel(c.bookId)}${c.number !== null ? ` · Chapter ${c.number}` : ''}`,
       }));
 
     const starResults: Result[] = STARS.filter((s) => s.name.toLowerCase().includes(q)).map((s) => ({
@@ -101,7 +108,7 @@ export default function SearchPage() {
           <div className="mt-8 flex flex-col items-center gap-2 text-center">
             <Sparkles size={18} className="text-sand/65" />
             <p className="type-body text-sand/65">
-              Search both books — 160+ chapters and reading methods — plus all 16 stars.
+              Search all the books — 190+ chapters and reading methods — plus all 16 stars.
             </p>
           </div>
         ) : null}

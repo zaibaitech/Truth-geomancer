@@ -31,10 +31,10 @@ export const VOL2_KEY_TITLE = "Key to the Sixteen Figures";
 
 export const MASTER_VOL2_CHAPTER_META: MasterVol2ChapterMeta[] = [
   {"id": "accuracy-of-a-chart", "number": 1, "label": "Chapter One", "title": "The Accuracy or Network of a Chart in Geomancy", "kind": "prose", "manuscriptPage": 1},
-  {"id": "process-and-skills-of-interpretation", "number": 2, "label": "Chapter Two", "title": "Process and Skills Involved in Interpretation of a Chat", "kind": "prose", "manuscriptPage": 2},
+  {"id": "process-and-skills-of-interpretation", "number": 2, "label": "Chapter Two", "title": "Process and Skills Involved in Interpretation of a Chart", "kind": "prose", "manuscriptPage": 2},
   {"id": "querent-testing-you", "number": 3, "label": "Chapter Three", "title": "How to Know if the Querent Has Come to Test You or Not and How to Protect Yourself from Bad People", "kind": "prose", "manuscriptPage": 5},
   {"id": "stars-in-sirri-saael", "number": 4, "label": "Chapter Four", "title": "Explanation of the Stars in Sirri Saael (Secret of the Querent/Questioner)", "kind": "prose", "manuscriptPage": 7},
-  {"id": "stars-that-follow-each-other", "number": 5, "label": "Chapter Five", "title": "Trackers/Stars That Follow Each Other in a Chat", "kind": "prose", "manuscriptPage": 15},
+  {"id": "stars-that-follow-each-other", "number": 5, "label": "Chapter Five", "title": "Trackers/Stars That Follow Each Other in a Chart", "kind": "prose", "manuscriptPage": 15},
   {"id": "stars-in-human-form", "number": 6, "label": "Chapter Six", "title": "Each Star and Its Characteristics in Its Human Form/Nature", "kind": "prose", "manuscriptPage": 22},
   {"id": "every-star-in-every-house", "number": 7, "label": "Chapter Seven", "title": "Every Star and Its Meaning in Every House in Geomancy (Izaa Mazala)", "kind": "divider", "manuscriptPage": 31},
   {"id": "house-1-yussif", "number": 8, "label": "Chapter Eight", "title": "House (1) Yussif and Its Explanation", "kind": "house", "figure": "yussif", "house": 1, "manuscriptPage": 31},
@@ -53,7 +53,7 @@ export const MASTER_VOL2_CHAPTER_META: MasterVol2ChapterMeta[] = [
   {"id": "house-14-yunus", "number": 20, "label": "Chapter Twenty", "title": "House (14) Yunus and Its Explanation", "kind": "house", "figure": "yunus", "house": 14, "manuscriptPage": 110},
   {"id": "house-15-usman", "number": 21, "label": "Chapter Twenty One", "title": "House (15) Osman and Its Explanation", "kind": "house", "figure": "usman", "house": 15, "manuscriptPage": 115},
   {"id": "house-16-musah", "number": 22, "label": "Chapter Twenty Two", "title": "House (16) Musah and Its Explanation", "kind": "house", "figure": "musah", "house": 16, "manuscriptPage": 122},
-  {"id": "one-chart-many-people", "number": 23, "label": "Chapter Twenty Three", "title": "If You Want to Use One Chat and Attend to Many People", "kind": "prose", "manuscriptPage": 129},
+  {"id": "one-chart-many-people", "number": 23, "label": "Chapter Twenty Three", "title": "If You Want to Use One Chart and Attend to Many People", "kind": "prose", "manuscriptPage": 129},
   {"id": "enemies-working-against-you", "number": 24, "label": "Chapter Twenty Four", "title": "If One Wants to Know if His/Her Enemies Are Working Against Him/Her and How to Solve It", "kind": "prose", "manuscriptPage": 131},
   {"id": "back-to-sender", "number": 25, "label": "Chapter Twenty Five", "title": "Back to Sender in Geomancy", "kind": "prose", "manuscriptPage": 132},
   {"id": "notes-on-back-to-sender", "number": 26, "label": "Chapter Twenty Six", "title": "Important Notes About Doing Back to Sender", "kind": "prose", "manuscriptPage": 136}

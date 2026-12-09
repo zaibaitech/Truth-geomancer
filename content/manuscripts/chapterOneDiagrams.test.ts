@@ -236,8 +236,8 @@ describe("Chapter One diagram data (source restoration, page 4-6)", () => {
       }
     });
 
-    it("gives the complete chart the source's own introductory line, quoted verbatim", () => {
-      expect(COMPLETE_CHART_INTRO).toBe("So we have the chat as follows:");
+    it("gives the complete chart the source's own introductory line (with the owner-requested \"chat\" -> \"chart\" correction)", () => {
+      expect(COMPLETE_CHART_INTRO).toBe("So we have the chart as follows:");
     });
 
     it("groups every one of the sixteen houses exactly once, using the chapter's own terminology", () => {

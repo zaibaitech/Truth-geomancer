@@ -77,7 +77,7 @@ export const STAR_USE_ENTRIES: StarUseEntry[] = [
     entryNumber: 1,
     sourcePage: 8,
     house6Text:
-      'If you draw a chat and found Yussif in house six (6), It means the sickness is from enemity (witchcraft). Do the sadaka of massan (11), cow milk and red cock on Friday.',
+      'If you draw a chart and found Yussif in house six (6), It means the sickness is from enemity (witchcraft). Do the sadaka of massan (11), cow milk and red cock on Friday.',
     house2Text:
       'Also, If you found Yussif in house (2), it means he will send money to someone. it also mean financial instability. His/her success and finances are blocked. Do the sadaka above and write يا طاهر (251) times, suratul kuraish (5) times, and the hatim below for him/her to be drinking and be rubbing the body every day. The problem and the sickness will be gone inshaa Allah.',
     invocation: { arabic: 'يا طاهر', count: 251 },

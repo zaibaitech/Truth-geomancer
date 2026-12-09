@@ -118,7 +118,7 @@ describe('the Volume 2 reader page', () => {
     // House (1) sits inside Chapter Seven: no second "Chapter Eight" and no raw bold markers
     expect((html.match(/Chapter Eight(?!een)/g) ?? []).length).toBe(1);
     expect(html).not.toContain('**');
-    expect(html).toContain('House 15 — no entry is given for Yussif in the manuscript.');
+    expect(html).toContain('House 15 — no entry: Yussif can never fall in house 15 (the Judge), so the author gives none.');
     expect(html).toContain('<strong');
     expect(html).toContain('Manuscript page 136');
     expect(html).toContain('Back to Sender in Geomancy');

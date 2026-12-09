@@ -134,8 +134,8 @@ describe('the manuscript data', () => {
     expect(noEntry.map(([id]) => id)).toEqual([
       'house-1-yussif', 'house-2-adam', 'house-3-mahadi', 'house-4-iddris', 'house-7-umar', 'house-8-ayuba', 'house-13-hassan-hussein', 'house-14-yunus',
     ]);
-    expect(noEntry[0][1]).toBe('House 15 — no entry is given for Yussif in the manuscript.');
-    expect(noEntry[6][1]).toBe('House 15 — no entry is given for Hassan & Hussein in the manuscript.');
+    expect(noEntry[0][1]).toBe('House 15 — no entry: Yussif can never fall in house 15 (the Judge), so the author gives none.');
+    expect(noEntry[6][1]).toBe('House 15 — no entry: Hassan & Hussein can never fall in house 15 (the Judge), so the author gives none.');
     for (const c of VOL2_CHAPTERS.filter((x) => x.kind === 'house')) {
       const labels = c.blocks.filter((b) => b.t === 'item').map((b) => (b as { label: string }).label);
       // every house entry is labelled by its house: 1..16, with 15 absent only where an aside says so
@@ -147,6 +147,14 @@ describe('the manuscript data', () => {
     const last = umar.blocks.filter((b) => b.t === 'item').pop() as { label: string; paras: string[] };
     expect(last.label).toBe('16');
     expect(last.paras[0]).toContain('found in h16');
+  });
+
+  it('gives a House 15 note to exactly the stars that can never be the Judge (an odd number of dots)', () => {
+    // House 15 is the Judge, which always has an even number of dots, so a figure with an odd total can never fall there.
+    const odd = STARS.filter((s) => s.pattern.reduce((a, b) => a + b, 0) % 2 === 1).map((s) => s.id);
+    const noted = VOL2_CHAPTERS.filter((c) => c.blocks.some((b) => b.t === 'aside')).map((c) => c.figure);
+    expect(noted.sort()).toEqual([...odd].sort());
+    expect(odd).toHaveLength(8);
   });
 
   it('bolds the lead-in clause of each house entry and of the Back to Sender items', () => {

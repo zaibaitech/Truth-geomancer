@@ -707,7 +707,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
       {
         "t": "aside",
         "paras": [
-          "House 15 — no entry is given for Yussif in the manuscript."
+          "House 15 — no entry: Yussif can never fall in house 15 (the Judge), so the author gives none."
         ]
       },
       {
@@ -831,7 +831,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
       {
         "t": "aside",
         "paras": [
-          "House 15 — no entry is given for Adam in the manuscript."
+          "House 15 — no entry: Adam can never fall in house 15 (the Judge), so the author gives none."
         ]
       },
       {
@@ -954,7 +954,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
       {
         "t": "aside",
         "paras": [
-          "House 15 — no entry is given for Mahadi in the manuscript."
+          "House 15 — no entry: Mahadi can never fall in house 15 (the Judge), so the author gives none."
         ]
       },
       {
@@ -1077,7 +1077,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
       {
         "t": "aside",
         "paras": [
-          "House 15 — no entry is given for Iddris in the manuscript."
+          "House 15 — no entry: Iddris can never fall in house 15 (the Judge), so the author gives none."
         ]
       },
       {
@@ -1448,7 +1448,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
       {
         "t": "aside",
         "paras": [
-          "House 15 — no entry is given for Umar in the manuscript."
+          "House 15 — no entry: Umar can never fall in house 15 (the Judge), so the author gives none."
         ]
       },
       {
@@ -1571,7 +1571,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
       {
         "t": "aside",
         "paras": [
-          "House 15 — no entry is given for Ayubba in the manuscript."
+          "House 15 — no entry: Ayubba can never fall in house 15 (the Judge), so the author gives none."
         ]
       },
       {
@@ -2191,7 +2191,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
       {
         "t": "aside",
         "paras": [
-          "House 15 — no entry is given for Hassan & Hussein in the manuscript."
+          "House 15 — no entry: Hassan & Hussein can never fall in house 15 (the Judge), so the author gives none."
         ]
       },
       {
@@ -2314,7 +2314,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
       {
         "t": "aside",
         "paras": [
-          "House 15 — no entry is given for Yunus in the manuscript."
+          "House 15 — no entry: Yunus can never fall in house 15 (the Judge), so the author gives none."
         ]
       },
       {

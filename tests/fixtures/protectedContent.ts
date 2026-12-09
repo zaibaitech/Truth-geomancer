@@ -8,6 +8,7 @@
 // Groups map to the plan's protected categories:
 //   kanzul-text        153 Kanzul Mikban chapters / methods + front matter
 //   master-text        The Master of Geomancy chapters, Dedication, Introduction
+//   master-vol2-text   The Master of Geomancy, Vol. 2 chapters, figure-key intro and edition note
 //   master-star-uses   verbatim "stars and their uses" (Master Ch. 4)
 //   engine-methods     engine method quotes + verdict interpretations (all paid questions)
 //   verdict-logic      server verdict/parser wording (methodVerdicts, methodParser)
@@ -20,6 +21,7 @@ import { join } from 'node:path';
 import { ELEMENT_OCCUPATIONS, STAR_NOTES } from '@/lib/server/content/starNotes';
 import * as Kanzul from '@/lib/server/content/kanzulMikban';
 import * as Master from '@/lib/server/content/masterOfGeomancy';
+import * as MasterVol2 from '@/lib/server/content/masterOfGeomancyVol2';
 import { STAR_USE_ENTRIES } from '@/content/manuscripts/starUses';
 import * as Dreams from '@/content/manuscripts/dreamInterpretations';
 import * as GiftVisitor from '@/content/manuscripts/giftVisitorFigures';
@@ -56,6 +58,14 @@ function hatimTriplets(): ProtectedString[] {
   return out;
 }
 
+/** Vol. 2 paragraphs carry "{{fig:<id>}}" markers that the reader replaces with drawn figures, so the rendered
+ * text never contains them: fingerprint the text between the markers instead. */
+function vol2Strings(): string[] {
+  const split = (t: string) => t.split(/\{\{fig:[a-z-]+\}\}/).map((x) => x.trim()).filter(Boolean);
+  const paras = MasterVol2.VOL2_CHAPTERS.flatMap((c) => [c.title, ...c.blocks.flatMap((b) => [...(b.t === 'term' ? [b.name] : []), ...b.paras])]);
+  return [...paras, MasterVol2.VOL2_KEY_INTRO, MasterVol2.VOL2_EDITION_NOTE].flatMap(split);
+}
+
 export function protectedStrings(): ProtectedString[] {
   const questionDir = 'lib/raml/engine/questions';
   const questionFiles = readdirSync(join(REPO_ROOT, questionDir))
@@ -76,6 +86,7 @@ export function protectedStrings(): ProtectedString[] {
       dedication: Master.DEDICATION,
       chapters: Master.CHAPTERS,
     }),
+    ...fromValues('master-vol2-text', 'lib/server/content/masterOfGeomancyVol2.ts', vol2Strings()),
     ...fromValues('master-star-uses', 'content/manuscripts/starUses.ts', STAR_USE_ENTRIES),
     ...questionFiles.flatMap((f) => fromLiterals('engine-methods', f)),
     ...fromLiterals('verdict-logic', 'lib/server/raml/methodVerdicts.ts'),
@@ -97,6 +108,7 @@ export function protectedStrings(): ProtectedString[] {
 export const PROTECTED_GROUPS = [
   'kanzul-text',
   'master-text',
+  'master-vol2-text',
   'master-star-uses',
   'engine-methods',
   'verdict-logic',

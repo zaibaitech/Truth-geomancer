@@ -53,11 +53,18 @@ function masterOfGeomancyUrls(): string[] {
   ];
 }
 
+/** Volume 2: the book page and its reader (no practice routes). */
+function masterVol2Urls(): string[] {
+  const base = '/books/master-of-geomancy-vol-2';
+  return [base, `${base}/read`];
+}
+
 /** Every URL "Download for offline" should fetch and cache for the given
  * book. Unknown book ids get just their own detail page — never an
  * assumption about content that doesn't exist. */
 export function offlineUrlsForBook(bookId: string): string[] {
   if (bookId === 'kanzul-mikban') return kanzulMikbanUrls();
   if (bookId === 'master-of-geomancy-vol-1') return masterOfGeomancyUrls();
+  if (bookId === 'master-of-geomancy-vol-2') return masterVol2Urls();
   return [`/books/${bookId}`];
 }

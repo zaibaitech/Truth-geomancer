@@ -65,6 +65,9 @@ describe('client cannot grant or revoke entitlements', () => {
       'contentService',
       'content/kanzulMikban',
       'content/masterOfGeomancy',
+      // The Master of Geomancy, Vol. 2 text: read only by the reader page, after its canAccessForUser() book check
+      // (same pattern as Vol. 1 above), and never imported by client code (tests/guards/importGraph.test.ts).
+      'content/masterOfGeomancyVol2',
       'readingVerdictService',
       'raml/readingService',
       'raml/practiceService',

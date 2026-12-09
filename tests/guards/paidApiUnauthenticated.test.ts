@@ -80,11 +80,13 @@ describe('paid APIs without an entitlement', () => {
     ['kanzul-mikban', KM_CHAPTERS[0].id],
     ['kanzul-mikban', KM_CHAPTERS[KM_CHAPTERS.length - 1].id],
     ['master-of-geomancy-vol-1', MASTER_CHAPTERS[0].id],
+    ['master-of-geomancy-vol-2', 'accuracy-of-a-chart'],
+    ['master-of-geomancy-vol-2', 'house-1-yussif'],
   ])('GET /api/books/%s/chapters/%s -> denied, no chapter text', async (bookId, chapterId) => {
     await expectDenied(await chapter(new Request('https://app.example.com/x'), { params: { bookId, chapterId } }));
   });
 
-  it.each(['kanzul-mikban', 'master-of-geomancy-vol-1'])('GET /api/books/%s/offline -> denied, no book bundle', async (bookId) => {
+  it.each(['kanzul-mikban', 'master-of-geomancy-vol-1', 'master-of-geomancy-vol-2'])('GET /api/books/%s/offline -> denied, no book bundle', async (bookId) => {
     await expectDenied(await offline(new Request('https://app.example.com/x'), { params: { bookId } }));
   });
 

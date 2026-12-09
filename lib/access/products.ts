@@ -8,6 +8,7 @@
 // metadata export carries them, so this catalogue never needs the full,
 // protected chapter text in its own import graph.
 import { KM_CHAPTER_META as KM_CHAPTERS } from '@/content/manuscripts/kanzulMikbanMeta';
+import { MASTER_VOL2_RELEASED } from '@/content/books';
 import { practicableMethodsForChapter } from '@/lib/raml/methodPractice';
 import type { Product } from './types';
 
@@ -63,6 +64,18 @@ export const MASTER_PRODUCT: Product = {
   ],
 };
 
+/** The Master of Geomancy, Vol. 2 — a standalone book grant, sold on its own. It is deliberately NOT
+ * part of COMPLETE_LIBRARY_PRODUCT or BUNDLE_PRODUCT (owner decision): owning either bundle does not
+ * grant Vol. 2. `active` follows the release switch in content/books.ts, so until release no one can
+ * buy, be granted or read it. Its price lives in lib/server/paystackCatalogue.ts. */
+export const MASTER_VOL2_PRODUCT: Product = {
+  id: 'master-of-geomancy-vol-2',
+  name: 'The Master of Geomancy, Vol. 2',
+  description: 'How to read the chart — the sixteen stars in every house.',
+  active: MASTER_VOL2_RELEASED,
+  entitlementGrants: [{ kind: 'book', bookId: 'master-of-geomancy-vol-2' }],
+};
+
 export const KANZUL_PRODUCT: Product = {
   id: 'kanzul-mikban',
   name: 'Kanzul Mikban',
@@ -104,7 +117,13 @@ export const COMPLETE_LIBRARY_PRODUCT: Product = {
 /** The full catalogue. Easy to extend later (a new book, a future course)
  * without touching access.ts — the access module only ever reads
  * `Product.entitlementGrants` generically. */
-export const PRODUCT_CATALOGUE: Product[] = [MASTER_PRODUCT, KANZUL_PRODUCT, COMPLETE_LIBRARY_PRODUCT, BUNDLE_PRODUCT];
+export const PRODUCT_CATALOGUE: Product[] = [
+  MASTER_PRODUCT,
+  MASTER_VOL2_PRODUCT,
+  KANZUL_PRODUCT,
+  COMPLETE_LIBRARY_PRODUCT,
+  BUNDLE_PRODUCT,
+];
 
 /** Products that stay in the catalogue so existing entitlements keep granting
  * access, but are no longer offered to new buyers. */

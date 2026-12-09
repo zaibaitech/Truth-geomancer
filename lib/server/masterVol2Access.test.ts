@@ -195,6 +195,14 @@ describe('the manuscript data', () => {
     }
   });
 
+  it('has none of the spelling mistakes that were corrected (chat for chart, enemity, consiquence, depts, ...)', () => {
+    const bad = /\b(chats?|enemn?ity|chiefte[an]?[nc]y|chieftoncy|chieftency|chieftancy|depts?|longlife|consiquence|interprete|desputes|marrigg?e|marrige|recorgnized|rivaries|seperat(?:e|ion)|jealouse|prostitudes|secreteful|secrete|okey|comming|compartible|normaly|alway|majic|pregenancy|ancestoral|appitite|voilence|acurate|inteligence|patners|officiel|surffering|seriousty|thinn?y|abdomin|hipocrates|particula)\b/i;
+    for (const c of VOL2_CHAPTERS) {
+      expect(c.title, c.id).not.toMatch(bad);
+      for (const b of c.blocks) for (const p of b.paras) expect(p, c.id).not.toMatch(bad);
+    }
+  });
+
   it('the public metadata carries no chapter text', () => {
     const publicJson = JSON.stringify(MASTER_VOL2_CHAPTER_META);
     for (const meta of listBookChapters(VOL2)) expect(Object.keys(meta)).not.toContain('blocks');

@@ -4,9 +4,10 @@
 // lib/server/contentService.ts, after an entitlement check, and by the reader Server Component after
 // the same check. The leak guards (tests/guards) treat this text as protected.
 //
-// Spelling, punctuation and phrasing are the author's own and are kept as transcribed (for example "Ayubba",
-// "Kallah Allahu", "Osman"). The one deliberate correction, made at the owner's request, is "chat" -> "chart":
-// the manuscript writes "chat" throughout for the word "chart". Do not otherwise correct the author's wording.
+// The author's phrasing and grammar are kept as transcribed ("talks about", "one need to", ...), and so are her
+// names and transliterations ("Ayubba", "Kallah Allahu", "Osman", "sadaka", "shaa Allah", ...). At the owner's
+// request, obvious SPELLING mistakes are corrected: "chat" -> "chart" (the manuscript writes "chat" throughout)
+// and the typos listed in lib/server/masterVol2Access.test.ts (e.g. "enemity", "consiquence", "depts").
 //
 // Inline figures: "{{fig:<star id>}}" marks a figure drawn in the text. <star id> is a content/stars.ts
 // id, and the reader draws the figure from that public table, so no dot data is stored here.
@@ -41,7 +42,7 @@ export const VOL2_KEY_INTRO =
   "The sixteen stars in the Bazdaaho order set out in Volume 1, read from right to left. Many figures in this volume are drawn without their name written beside them; this key identifies them.";
 
 export const VOL2_EDITION_NOTE =
-  "Transcribed from the author’s handwritten manuscript (136 pages). Spelling and phrasing are the author’s own, except that “chat” has been corrected to “chart” throughout. Each chapter opening gives the page it starts on in the original manuscript.";
+  "Transcribed from the author’s handwritten manuscript (136 pages). Phrasing is the author’s own; obvious spelling mistakes (such as “chat” for “chart”) have been corrected. Each chapter opening gives the page it starts on in the original manuscript.";
 
 export const VOL2_CHAPTERS: Vol2Chapter[] = [
   {
@@ -92,7 +93,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
       {
         "t": "p",
         "paras": [
-          "To interprete a chart, one need to know the process and skills involved. Some are as follows."
+          "To interpret a chart, one need to know the process and skills involved. Some are as follows."
         ]
       },
       {
@@ -120,14 +121,14 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "4",
         "paras": [
-          "Check the Sirri Saael (the secrete of the querent). Check in the chart how many houses are confirming what the Sirri Saael is talking about. This helps you to be more confident in the interpretation. To check the Sirri Saael, pick h1, h5, h9 and h13 and add them. Also, you can add Yussif {{fig:yussif}} to any star found in house one. The star you will get is the Sirri Saael."
+          "Check the Sirri Saael (the secret of the querent). Check in the chart how many houses are confirming what the Sirri Saael is talking about. This helps you to be more confident in the interpretation. To check the Sirri Saael, pick h1, h5, h9 and h13 and add them. Also, you can add Yussif {{fig:yussif}} to any star found in house one. The star you will get is the Sirri Saael."
         ]
       },
       {
         "t": "item",
         "label": "5",
         "paras": [
-          "Check the consiquence of the chart. After checking the above, also check the h16 if it's a good star his/her future or life will be good but if it's a bad star, he/she needs more prayers. To check the consiquence of a chart, pick h1, h12, h8 and h9 and add them. If it's a good star, it's going to be well and vice-versa."
+          "Check the consequence of the chart. After checking the above, also check the h16 if it's a good star his/her future or life will be good but if it's a bad star, he/she needs more prayers. To check the consequence of a chart, pick h1, h12, h8 and h9 and add them. If it's a good star, it's going to be well and vice-versa."
         ]
       },
       {
@@ -195,14 +196,14 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "Yussif {{fig:yussif}}, it means he/she is asking about the life of himself/herself, husband/wife, child or pregnancy; it also talks about enemity in the family. It talks about sadness and sorrow."
+          "Yussif {{fig:yussif}}, it means he/she is asking about the life of himself/herself, husband/wife, child or pregnancy; it also talks about enmity in the family. It talks about sadness and sorrow."
         ]
       },
       {
         "t": "item",
         "label": "2",
         "paras": [
-          "If it's Adam {{fig:adam}}, it means he/she is asking about money, business, depts, financial problem, it talks about lost of money or child. It talks about selling of a property."
+          "If it's Adam {{fig:adam}}, it means he/she is asking about money, business, debts, financial problem, it talks about lost of money or child. It talks about selling of a property."
         ]
       },
       {
@@ -244,7 +245,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "8",
         "paras": [
-          "If it is Ayubba {{fig:ayuba}}, it talks about death, funerals, heartbreaks and sadness, it talks about the returning of something that has been lost for a long-time. It talks about enemity around you when it repeats in a chart. If it repeats or found in the first 4 houses (Umuhat) or second 4 houses, it means your enemies are closer to you and can easily harm you."
+          "If it is Ayubba {{fig:ayuba}}, it talks about death, funerals, heartbreaks and sadness, it talks about the returning of something that has been lost for a long-time. It talks about enmity around you when it repeats in a chart. If it repeats or found in the first 4 houses (Umuhat) or second 4 houses, it means your enemies are closer to you and can easily harm you."
         ]
       },
       {
@@ -258,7 +259,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "10",
         "paras": [
-          "If it is Sulemana {{fig:sulemana}}, it talks about leadership, ranks, chieftancy titles or issues, it talks about work or job searching. It talks about double-dating or polygamy. It talks about how great someone will be in future"
+          "If it is Sulemana {{fig:sulemana}}, it talks about leadership, ranks, chieftaincy titles or issues, it talks about work or job searching. It talks about double-dating or polygamy. It talks about how great someone will be in future"
         ]
       },
       {
@@ -272,7 +273,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "12",
         "paras": [
-          "If it is Nuhu {{fig:nuhu}}, it talks about enemity, envy and jealousy, rivaries, financial problems or business losts. It talks about family problems or relationship problems. It talks about a fight/war that will cause more problems in town."
+          "If it is Nuhu {{fig:nuhu}}, it talks about enmity, envy and jealousy, rivalries, financial problems or business losts. It talks about family problems or relationship problems. It talks about a fight/war that will cause more problems in town."
         ]
       },
       {
@@ -293,7 +294,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "15",
         "paras": [
-          "If it is Osman {{fig:usman}}, it talks about success, weighing or scaling of 2 or more things to choose the right one. It talks about the greatness of someone. It talks about court case, police or chieftancy case."
+          "If it is Osman {{fig:usman}}, it talks about success, weighing or scaling of 2 or more things to choose the right one. It talks about the greatness of someone. It talks about court case, police or chieftaincy case."
         ]
       },
       {
@@ -323,7 +324,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "{{fig:yussif}} {{fig:yussif}} – It talks about good news of two brothers or something is on the way coming, it also talks about death of a lady or female kid. It talks about miscarriage or abdominal pain. It talks about enemity sickness (Sihir). Do the sadaka of a red cock, red abaya/jalabiya and red money"
+          "{{fig:yussif}} {{fig:yussif}} – It talks about good news of two brothers or something is on the way coming, it also talks about death of a lady or female kid. It talks about miscarriage or abdominal pain. It talks about enmity sickness (Sihir). Do the sadaka of a red cock, red abaya/jalabiya and red money"
         ]
       },
       {
@@ -386,7 +387,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "10",
         "paras": [
-          "{{fig:sulemana}} {{fig:sulemana}} – It talks about pregnancy, it talks about high positions in a company or workplace. It talks about chieftancy titles, it talks about twins or 2 things at the same time."
+          "{{fig:sulemana}} {{fig:sulemana}} – It talks about pregnancy, it talks about high positions in a company or workplace. It talks about chieftaincy titles, it talks about twins or 2 things at the same time."
         ]
       },
       {
@@ -428,7 +429,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "16",
         "paras": [
-          "{{fig:musah}} {{fig:musah}} – It talks about short lifespan of the person. Do the sadaka of a red goat. It talks about crowds like congregation in a church or mosque, Jomaza etc. It also talks about the seperation of people."
+          "{{fig:musah}} {{fig:musah}} – It talks about short lifespan of the person. Do the sadaka of a red goat. It talks about crowds like congregation in a church or mosque, Jomaza etc. It also talks about the separation of people."
         ]
       }
     ]
@@ -474,7 +475,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "name": "Iddris",
         "fig": "iddris",
         "paras": [
-          "It is a female star, white in color, big head, dark blue eyes with rounded face, wide shoulders, long fore-arms, thiny waist and legs with large feet, don't talk much, fearful and timid. Very shy and most of them find it difficult to get married or get a stable relationship."
+          "It is a female star, white in color, big head, dark blue eyes with rounded face, wide shoulders, long fore-arms, thin waist and legs with large feet, don't talk much, fearful and timid. Very shy and most of them find it difficult to get married or get a stable relationship."
         ]
       },
       {
@@ -483,7 +484,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "name": "Ibrahim",
         "fig": "ibrahim",
         "paras": [
-          "It is a male star, white in color, small head and face. Small waist, small buttocks with thiny legs and feet. Slim body with defected eye mostly."
+          "It is a male star, white in color, small head and face. Small waist, small buttocks with thin legs and feet. Slim body with defected eye mostly."
         ]
       },
       {
@@ -501,7 +502,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "name": "Umar",
         "fig": "umar",
         "paras": [
-          "It is a male star dignified and well respected, talks a lot, very violent and jealouse, fair in complexion, medium height, big head and small neck. Heavy waist, buttocks, thighs, legs and large feet. It is one of the baddest star in geomancy."
+          "It is a male star dignified and well respected, talks a lot, very violent and jealous, fair in complexion, medium height, big head and small neck. Heavy waist, buttocks, thighs, legs and large feet. It is one of the baddest star in geomancy."
         ]
       },
       {
@@ -537,7 +538,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "name": "Ali",
         "fig": "ali",
         "paras": [
-          "It is a male star, medium height, big head and rounded face. Little thighs, legs and huge feet. Small chest and stomach. Thinny waist and buttocks. Love to talk all the time. Very brave and clever. Beautiful mixed color. Have a lot of expectations in life."
+          "It is a male star, medium height, big head and rounded face. Little thighs, legs and huge feet. Small chest and stomach. Thin waist and buttocks. Love to talk all the time. Very brave and clever. Beautiful mixed color. Have a lot of expectations in life."
         ]
       },
       {
@@ -546,7 +547,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "name": "Nuhu",
         "fig": "nuhu",
         "paras": [
-          "It is a female star, chocolate in color, medium height, big head and wide face. Black eyes with eyebrows, broad shoulders and chest with slim waist and thin thighs and legs, small feet. Very playful and full of sense of humor/entertaining, loves sex a lot and most of them are prostitudes/womanizers."
+          "It is a female star, chocolate in color, medium height, big head and wide face. Black eyes with eyebrows, broad shoulders and chest with slim waist and thin thighs and legs, small feet. Very playful and full of sense of humor/entertaining, loves sex a lot and most of them are prostitutes/womanizers."
         ]
       },
       {
@@ -564,7 +565,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "name": "Yunus",
         "fig": "yunus",
         "paras": [
-          "It is a female star, fair in color, very light body and not tall, small head with rounded face, blue eyes with little side burnt on her cheek, broad shoulders, small waist, thighs, legs and feet. Keeps things to herself/very secreteful, shakes a lot, talks about denials mostly and very tempered."
+          "It is a female star, fair in color, very light body and not tall, small head with rounded face, blue eyes with little side burnt on her cheek, broad shoulders, small waist, thighs, legs and feet. Keeps things to herself/very secretive, shakes a lot, talks about denials mostly and very tempered."
         ]
       },
       {
@@ -610,7 +611,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "**When Yussif {{fig:yussif}} is found in h1**, it talks about sadness, longlife, enemity, lost of something, traveling that is good & a stranger (man) that will visit you soon."
+          "**When Yussif {{fig:yussif}} is found in h1**, it talks about sadness, long life, enmity, lost of something, traveling that is good & a stranger (man) that will visit you soon."
         ]
       },
       {
@@ -666,14 +667,14 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "9",
         "paras": [
-          "{{fig:yussif}} **If yussif is found in h9**, it talks about traveling that's good but you will be sick a little on the way, you may see blood or you will bleed on the way but in shaa Allah you be okey."
+          "{{fig:yussif}} **If yussif is found in h9**, it talks about traveling that's good but you will be sick a little on the way, you may see blood or you will bleed on the way but in shaa Allah you be okay."
         ]
       },
       {
         "t": "item",
         "label": "10",
         "paras": [
-          "{{fig:yussif}} **If yussif is found in h10**, it talks about searching for a job/work, chieftancy title, promotion or traveling abroad, it talks about a funeral of a chief or an elderly person in the house or community."
+          "{{fig:yussif}} **If yussif is found in h10**, it talks about searching for a job/work, chieftaincy title, promotion or traveling abroad, it talks about a funeral of a chief or an elderly person in the house or community."
         ]
       },
       {
@@ -687,14 +688,14 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "12",
         "paras": [
-          "{{fig:yussif}} **If yussif is found in h12**, it talks about female enemity in your family, lost of something you may not get it again, it talks about longlife of the person."
+          "{{fig:yussif}} **If yussif is found in h12**, it talks about female enmity in your family, lost of something you may not get it again, it talks about long life of the person."
         ]
       },
       {
         "t": "item",
         "label": "13",
         "paras": [
-          "{{fig:yussif}} **If yussif is found in h13**, it talks about a fight/quarrel or misunderstanding between couple or lovers in a relationship, funeral of a chief or a woman in your house but you have a longlife."
+          "{{fig:yussif}} **If yussif is found in h13**, it talks about a fight/quarrel or misunderstanding between couple or lovers in a relationship, funeral of a chief or a woman in your house but you have a long life."
         ]
       },
       {
@@ -733,8 +734,8 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "{{fig:adam}} **If Adam is found in h1**, it talks about money that's on the way comming to you the querent and the geomancer soon, you get an egg and write the symbol of Adam on the 4 sides of the egg, make your intentions about the money and place the egg on the Adam on h1 in the chart, that is if you are using sand. Later you can pick it and send it to ants hole (baitul namli). In shaa Allah the money will come a lot.",
-          "It also talks about someone that is coming to pay your depts he/she is owing you. It talks about a fight that will happen between you and someone, it talks about travelings that involves business or money."
+          "{{fig:adam}} **If Adam is found in h1**, it talks about money that's on the way coming to you the querent and the geomancer soon, you get an egg and write the symbol of Adam on the 4 sides of the egg, make your intentions about the money and place the egg on the Adam on h1 in the chart, that is if you are using sand. Later you can pick it and send it to ants hole (baitul namli). In shaa Allah the money will come a lot.",
+          "It also talks about someone that is coming to pay your debts he/she is owing you. It talks about a fight that will happen between you and someone, it talks about travelings that involves business or money."
         ]
       },
       {
@@ -804,21 +805,21 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "11",
         "paras": [
-          "{{fig:adam}} **If Adam is found in h11**, it talks about depts, expectation of money, payment of depts, either you are owing or someone is owing you and the person is coming to pay you."
+          "{{fig:adam}} **If Adam is found in h11**, it talks about debts, expectation of money, payment of debts, either you are owing or someone is owing you and the person is coming to pay you."
         ]
       },
       {
         "t": "item",
         "label": "12",
         "paras": [
-          "{{fig:adam}} **If Adam is found in h12**, it talks about you over-coming your enemies. Do the sadaka of a red fresh meat, red money, and red cola nut (7), in shaa Allah you will over come them, it talks about a fight or desputes between you and someone. Try to avoid it."
+          "{{fig:adam}} **If Adam is found in h12**, it talks about you over-coming your enemies. Do the sadaka of a red fresh meat, red money, and red cola nut (7), in shaa Allah you will over come them, it talks about a fight or disputes between you and someone. Try to avoid it."
         ]
       },
       {
         "t": "item",
         "label": "13",
         "paras": [
-          "{{fig:adam}} **If Adam is found in h13**, it talks about money that's on the way coming as it is in h1, h2 and h9, do the same egg sadaka. It talks about financial difficulties, business problems. The querent supposed to be wealthy in life but due to enemity problems."
+          "{{fig:adam}} **If Adam is found in h13**, it talks about money that's on the way coming as it is in h1, h2 and h9, do the same egg sadaka. It talks about financial difficulties, business problems. The querent supposed to be wealthy in life but due to enmity problems."
         ]
       },
       {
@@ -878,7 +879,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "4",
         "paras": [
-          "{{fig:mahadi}} **If mahadi is found in h4**, it talks about longlife and good health, it talks about childbirth problem, do the sadaka of a sheep."
+          "{{fig:mahadi}} **If mahadi is found in h4**, it talks about long life and good health, it talks about childbirth problem, do the sadaka of a sheep."
         ]
       },
       {
@@ -899,7 +900,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "7",
         "paras": [
-          "{{fig:mahadi}} **If mahadi is found in h7**, it talks about relationship or marriage problems, a divorce or difficult to get a stable marriage or relationship. Sometimes this is caused by jinn spirits, bad behavior, both not been compartible etc. It talks about a stranger."
+          "{{fig:mahadi}} **If mahadi is found in h7**, it talks about relationship or marriage problems, a divorce or difficult to get a stable marriage or relationship. Sometimes this is caused by jinn spirits, bad behavior, both not been compatible etc. It talks about a stranger."
         ]
       },
       {
@@ -934,7 +935,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "12",
         "paras": [
-          "{{fig:mahadi}} **If mahadi is found in h12**, it talks about enemity within the family that will always be there but in shaa Allah you will over come it, you the geomancer will get a female stranger that will be talking about illness, it talks about a colored lady that's destroying the family."
+          "{{fig:mahadi}} **If mahadi is found in h12**, it talks about enmity within the family that will always be there but in shaa Allah you will over come it, you the geomancer will get a female stranger that will be talking about illness, it talks about a colored lady that's destroying the family."
         ]
       },
       {
@@ -994,14 +995,14 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "3",
         "paras": [
-          "{{fig:iddris}} **If Iddris is found in h3**, it talks about bad relationship, the partner is normaly far from him/her, you will be blessed through the person but might not marry him/her."
+          "{{fig:iddris}} **If Iddris is found in h3**, it talks about bad relationship, the partner is normally far from him/her, you will be blessed through the person but might not marry him/her."
         ]
       },
       {
         "t": "item",
         "label": "4",
         "paras": [
-          "{{fig:iddris}} **If Iddris is found in h4**, it talks about longlife and prosperity, it talks about a sadaka you supposed to do but you didn't do it and it's spoiling things for you in your life. It talks about inheritance or knowledge, it talks about rain."
+          "{{fig:iddris}} **If Iddris is found in h4**, it talks about long life and prosperity, it talks about a sadaka you supposed to do but you didn't do it and it's spoiling things for you in your life. It talks about inheritance or knowledge, it talks about rain."
         ]
       },
       {
@@ -1022,7 +1023,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "7",
         "paras": [
-          "{{fig:iddris}} **If Iddris is found in h7**, it talks about a relationship that is not good, mostly he/she alway cheat, sleeping around. It talks about accident that is yet to happen, do the sadaka of water/mineral/drinks etc."
+          "{{fig:iddris}} **If Iddris is found in h7**, it talks about a relationship that is not good, mostly he/she always cheat, sleeping around. It talks about accident that is yet to happen, do the sadaka of water/mineral/drinks etc."
         ]
       },
       {
@@ -1043,35 +1044,35 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "10",
         "paras": [
-          "{{fig:iddris}} **If Iddris is found in h10**, it talks about delaying of building/construction/farming due to enemity problem, it also talks about an enemity in a work place."
+          "{{fig:iddris}} **If Iddris is found in h10**, it talks about delaying of building/construction/farming due to enmity problem, it also talks about an enmity in a work place."
         ]
       },
       {
         "t": "item",
         "label": "11",
         "paras": [
-          "{{fig:iddris}} **If Iddris is found in h11**, it talks about money that's on the way but will delay a little, it talks about a relationship or marriage that involve enemity because you snatched the man/woman from someone, very dark and tall."
+          "{{fig:iddris}} **If Iddris is found in h11**, it talks about money that's on the way but will delay a little, it talks about a relationship or marriage that involve enmity because you snatched the man/woman from someone, very dark and tall."
         ]
       },
       {
         "t": "item",
         "label": "12",
         "paras": [
-          "{{fig:iddris}} **If Iddris is found in h12**, it talks about longlife but your enemies will not live to see your bright future, it talks about enemity in silence but killing you within."
+          "{{fig:iddris}} **If Iddris is found in h12**, it talks about long life but your enemies will not live to see your bright future, it talks about enmity in silence but killing you within."
         ]
       },
       {
         "t": "item",
         "label": "13",
         "paras": [
-          "{{fig:iddris}} **If Iddris is found in h13**, it talks about jinn spirits or spiritual marriage, it talks about gifts or good news mostly from a lady, it talks about enemity or a spell that was done on you to destroy your good destiny."
+          "{{fig:iddris}} **If Iddris is found in h13**, it talks about jinn spirits or spiritual marriage, it talks about gifts or good news mostly from a lady, it talks about enmity or a spell that was done on you to destroy your good destiny."
         ]
       },
       {
         "t": "item",
         "label": "14",
         "paras": [
-          "{{fig:iddris}} **If Iddris is found in h14**, it talks about a relationship or gifts that the querent is asking about, it talks about inheritance that a family is fighting over that will lead to serious enemity."
+          "{{fig:iddris}} **If Iddris is found in h14**, it talks about a relationship or gifts that the querent is asking about, it talks about inheritance that a family is fighting over that will lead to serious enmity."
         ]
       },
       {
@@ -1103,7 +1104,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "{{fig:ibrahim}} **If Ibrahim is found in h1**, it talks about a fight or quarrel or argument that will lead to enemity. You may get sirri (a spell or majic) sickness through it, so try to avoid it, it talks about strangers that will soon visit you, it talks about child-birth or pregnancy, it talks about a dept that he/she will refuse to pay that may lead to enemity."
+          "{{fig:ibrahim}} **If Ibrahim is found in h1**, it talks about a fight or quarrel or argument that will lead to enmity. You may get sirri (a spell or magic) sickness through it, so try to avoid it, it talks about strangers that will soon visit you, it talks about child-birth or pregnancy, it talks about a debt that he/she will refuse to pay that may lead to enmity."
         ]
       },
       {
@@ -1117,7 +1118,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "3",
         "paras": [
-          "{{fig:ibrahim}} **If Ibrahim is found in h3**, it talks about your money that will be in dept and will not be paid to you again, the money is normally owed by a relative or friend. It talk about a business that has a lot of money but you the querent is not making any profit from it, It talks about a fight in a family that will cause a lot of problems, it talks about a sick person that will not make it when it's following each other in h2 and h3 or h3 and 4."
+          "{{fig:ibrahim}} **If Ibrahim is found in h3**, it talks about your money that will be in debt and will not be paid to you again, the money is normally owed by a relative or friend. It talk about a business that has a lot of money but you the querent is not making any profit from it, It talks about a fight in a family that will cause a lot of problems, it talks about a sick person that will not make it when it's following each other in h2 and h3 or h3 and 4."
         ]
       },
       {
@@ -1138,7 +1139,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "6",
         "paras": [
-          "{{fig:ibrahim}} **If Ibrahim is found in h6**, it talks about a sick person that is on the way coming to you, It talks about lost of things you will see later, it talks about depts that people are owing you but most of them will not pay you, this will lead to a fight or enemity among you and them."
+          "{{fig:ibrahim}} **If Ibrahim is found in h6**, it talks about a sick person that is on the way coming to you, It talks about lost of things you will see later, it talks about debts that people are owing you but most of them will not pay you, this will lead to a fight or enmity among you and them."
         ]
       },
       {
@@ -1166,7 +1167,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "10",
         "paras": [
-          "{{fig:ibrahim}} **If Ibrahim is found in h10**, it talks about the location or workside of the person that is not good, it talks a chieftency title or rank in a workplace is not good for you so don't take it if it's giving to you, there is a lot of enemity in it."
+          "{{fig:ibrahim}} **If Ibrahim is found in h10**, it talks about the location or workside of the person that is not good, it talks a chieftaincy title or rank in a workplace is not good for you so don't take it if it's giving to you, there is a lot of enmity in it."
         ]
       },
       {
@@ -1180,7 +1181,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "12",
         "paras": [
-          "{{fig:ibrahim}} **If Ibrahim is found in h12**, it talks about enemity within your house or family, you will get enemity sickness that may start from your ribs to the rest of your body."
+          "{{fig:ibrahim}} **If Ibrahim is found in h12**, it talks about enmity within your house or family, you will get enmity sickness that may start from your ribs to the rest of your body."
         ]
       },
       {
@@ -1227,7 +1228,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "{{fig:issah}} **If Issah is found in h1**, it talks about an enemity sickness that normally come from home, they send you to outside witches to kill you because they could not do it, it talks about you loosing somethings that you may never get them again, it talks about financial problems."
+          "{{fig:issah}} **If Issah is found in h1**, it talks about an enmity sickness that normally come from home, they send you to outside witches to kill you because they could not do it, it talks about you loosing somethings that you may never get them again, it talks about financial problems."
         ]
       },
       {
@@ -1276,7 +1277,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "8",
         "paras": [
-          "{{fig:issah}} **If Issah is found in h8**, it talks about a funeral of an elderly person, It talks about strong fight or misunderstanding that may leads to enemity in the family or town."
+          "{{fig:issah}} **If Issah is found in h8**, it talks about a funeral of an elderly person, It talks about strong fight or misunderstanding that may leads to enmity in the family or town."
         ]
       },
       {
@@ -1290,7 +1291,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "10",
         "paras": [
-          "{{fig:issah}} **If Issah is found in h10**, it talks about sacking someone from a work place or a company, it also talks about removing someone from a high position like a king/queen, minister or president etc., it talks about problems in a workplace, enemity or difficulties in getting a job/work."
+          "{{fig:issah}} **If Issah is found in h10**, it talks about sacking someone from a work place or a company, it also talks about removing someone from a high position like a king/queen, minister or president etc., it talks about problems in a workplace, enmity or difficulties in getting a job/work."
         ]
       },
       {
@@ -1304,7 +1305,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "12",
         "paras": [
-          "{{fig:issah}} **If Issah is found in h12**, it talks about a lot of secrets enemies in your life that are attacking in secrete but you don't know."
+          "{{fig:issah}} **If Issah is found in h12**, it talks about a lot of secrets enemies in your life that are attacking in secret but you don't know."
         ]
       },
       {
@@ -1318,7 +1319,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "14",
         "paras": [
-          "{{fig:issah}} **If Issah is found in h14**, it about an enemity sickness that has been in your body for a very longtime, it also talks about a love relationship, do the sadaka of a red ram any amount of money you have, send them outside your town to a different town."
+          "{{fig:issah}} **If Issah is found in h14**, it about an enmity sickness that has been in your body for a very longtime, it also talks about a love relationship, do the sadaka of a red ram any amount of money you have, send them outside your town to a different town."
         ]
       },
       {
@@ -1351,14 +1352,14 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "{{fig:umar}} **If Umar is found in h1**, it talks about female enemity that has been blocking your success, it talks about a relationship that is not good for you, the person is fair in complexion, it talks about a fight in town that will cause a lot of damages including taking someone's life. do the sadaka of a red goat and a new cutlass."
+          "{{fig:umar}} **If Umar is found in h1**, it talks about female enmity that has been blocking your success, it talks about a relationship that is not good for you, the person is fair in complexion, it talks about a fight in town that will cause a lot of damages including taking someone's life. do the sadaka of a red goat and a new cutlass."
         ]
       },
       {
         "t": "item",
         "label": "2",
         "paras": [
-          "{{fig:umar}} **If Umar is found in h2**, it talks about financial problems due to enemity in the family, do the sadaka of a red goat that involves recitations from the Kur'an."
+          "{{fig:umar}} **If Umar is found in h2**, it talks about financial problems due to enmity in the family, do the sadaka of a red goat that involves recitations from the Kur'an."
         ]
       },
       {
@@ -1414,7 +1415,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "10",
         "paras": [
-          "{{fig:umar}} **If Umar is found in h10**, it talks about a funeral of a king/chief, or queen or prince, it talks about chieftency title, rank or big position in a workplace that is not good for you, it talks about problems in a workplace."
+          "{{fig:umar}} **If Umar is found in h10**, it talks about a funeral of a king/chief, or queen or prince, it talks about chieftaincy title, rank or big position in a workplace that is not good for you, it talks about problems in a workplace."
         ]
       },
       {
@@ -1428,7 +1429,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "12",
         "paras": [
-          "{{fig:umar}} **If Umar is found in h12**, it talks about female enemity, in your life that has been destroying what you have been trying to build, it also talks about machines like car, motor-bike, tractors etc. that supposed to be given to you by someone."
+          "{{fig:umar}} **If Umar is found in h12**, it talks about female enmity, in your life that has been destroying what you have been trying to build, it also talks about machines like car, motor-bike, tractors etc. that supposed to be given to you by someone."
         ]
       },
       {
@@ -1474,7 +1475,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "{{fig:ayuba}} **If Ayubba is found in h1**, it talks about an enemity or enemity sickness that will take a long time cure, it also talks about fear, sadness or how dark something is or someone's heart is."
+          "{{fig:ayuba}} **If Ayubba is found in h1**, it talks about an enmity or enmity sickness that will take a long time cure, it also talks about fear, sadness or how dark something is or someone's heart is."
         ]
       },
       {
@@ -1509,7 +1510,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "6",
         "paras": [
-          "{{fig:ayuba}} **If Ayubba is found in h6**, it talks about jinni or spiritual marriage. it talks about sickness from the abdomin to the knees, it talks about sadness and worries, It also talks about lost of something."
+          "{{fig:ayuba}} **If Ayubba is found in h6**, it talks about jinni or spiritual marriage. it talks about sickness from the abdomen to the knees, it talks about sadness and worries, It also talks about lost of something."
         ]
       },
       {
@@ -1551,14 +1552,14 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "12",
         "paras": [
-          "{{fig:ayuba}} **If Ayubba is found in h12**, it talks about strong enemity in your family or house and it will be very difficult or will take a longtime to solve it, it talks about a stranger that will visit you with bad intentions."
+          "{{fig:ayuba}} **If Ayubba is found in h12**, it talks about strong enmity in your family or house and it will be very difficult or will take a longtime to solve it, it talks about a stranger that will visit you with bad intentions."
         ]
       },
       {
         "t": "item",
         "label": "13",
         "paras": [
-          "{{fig:ayuba}} **If Ayubba is found in h13**, it talks about enemity that you will get through a man/woman you have married or you want to marry, he/she is mostly dark in color, it also talks about cheating or marrying more than one,"
+          "{{fig:ayuba}} **If Ayubba is found in h13**, it talks about enmity that you will get through a man/woman you have married or you want to marry, he/she is mostly dark in color, it also talks about cheating or marrying more than one,"
         ]
       },
       {
@@ -1604,7 +1605,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "2",
         "paras": [
-          "{{fig:kalla-allahu}} **If it is found in h2**, it talks about sending money to someone or financial instability, it talks about depts that is on you."
+          "{{fig:kalla-allahu}} **If it is found in h2**, it talks about sending money to someone or financial instability, it talks about debts that is on you."
         ]
       },
       {
@@ -1632,7 +1633,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "6",
         "paras": [
-          "{{fig:kalla-allahu}} **If it is found in h6**, it talks about 2 or more people been sick, it talks about enemity from far not closer to you."
+          "{{fig:kalla-allahu}} **If it is found in h6**, it talks about 2 or more people been sick, it talks about enmity from far not closer to you."
         ]
       },
       {
@@ -1667,14 +1668,14 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "11",
         "paras": [
-          "{{fig:kalla-allahu}} **If it is found in h11**, it talks about traveling that one is expecting already, it talks hipocrates around you that has been causing problems for you for a very long time, it talks about moving or parking out of a place to a new place."
+          "{{fig:kalla-allahu}} **If it is found in h11**, it talks about traveling that one is expecting already, it talks hypocrites around you that has been causing problems for you for a very long time, it talks about moving or parking out of a place to a new place."
         ]
       },
       {
         "t": "item",
         "label": "12",
         "paras": [
-          "{{fig:kalla-allahu}} **If it is found in h12**, it talks about an enemity that is met closer to you but can harm or destroy you, it talks about traveling that is not good because you may meet your enemies on your way (armed rubbers, killers, kidnappers etc.)"
+          "{{fig:kalla-allahu}} **If it is found in h12**, it talks about an enmity that is met closer to you but can harm or destroy you, it talks about traveling that is not good because you may meet your enemies on your way (armed rubbers, killers, kidnappers etc.)"
         ]
       },
       {
@@ -1721,21 +1722,21 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "{{fig:sulemana}} **If it is found in h1**, it talks about chieftency titles, a rank or high position that will be giving to the querent or he/she is the one interested in getting it, it talks about double-dating in a relationship or one want to marry more than one partners, it talks about a lady who want to make a choice from many men on whom to marry."
+          "{{fig:sulemana}} **If it is found in h1**, it talks about chieftaincy titles, a rank or high position that will be giving to the querent or he/she is the one interested in getting it, it talks about double-dating in a relationship or one want to marry more than one partners, it talks about a lady who want to make a choice from many men on whom to marry."
         ]
       },
       {
         "t": "item",
         "label": "2",
         "paras": [
-          "{{fig:sulemana}} **If it is found in h2**, it talks about money that suppose to come to you but it didn't due to blockage from enemity, it talks about cheating in a relationship or the man want to have another wife."
+          "{{fig:sulemana}} **If it is found in h2**, it talks about money that suppose to come to you but it didn't due to blockage from enmity, it talks about cheating in a relationship or the man want to have another wife."
         ]
       },
       {
         "t": "item",
         "label": "3",
         "paras": [
-          "{{fig:sulemana}} **If it is found in h3**, it talks about a relationship that is not good at all, it also talks about double-dating, it also talks about manhood sickness, either it is dead, or weak in action, it also talks about enemity from friends husband/wife."
+          "{{fig:sulemana}} **If it is found in h3**, it talks about a relationship that is not good at all, it also talks about double-dating, it also talks about manhood sickness, either it is dead, or weak in action, it also talks about enmity from friends husband/wife."
         ]
       },
       {
@@ -1756,7 +1757,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "6",
         "paras": [
-          "{{fig:sulemana}} **If it is found in h6**, it talks about a sickness or death of an animal, it talks about 2 ladies that will visit you, they will talk about marrige or relationship problems, it also talks about theft cases, it talks about cheating in a relationship or marrigge,"
+          "{{fig:sulemana}} **If it is found in h6**, it talks about a sickness or death of an animal, it talks about 2 ladies that will visit you, they will talk about marriage or relationship problems, it also talks about theft cases, it talks about cheating in a relationship or marriage,"
         ]
       },
       {
@@ -1798,35 +1799,35 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "12",
         "paras": [
-          "{{fig:sulemana}} **If it is found in h12**, it talks about strong enemity within or around you, there is a spell on you that is pulling you backward in life, it is a blockage between you and your success and if it is not broken it will be difficult for you to make it in life. Do the sadaka of 7 different cereal food stuffs and a black goat."
+          "{{fig:sulemana}} **If it is found in h12**, it talks about strong enmity within or around you, there is a spell on you that is pulling you backward in life, it is a blockage between you and your success and if it is not broken it will be difficult for you to make it in life. Do the sadaka of 7 different cereal food stuffs and a black goat."
         ]
       },
       {
         "t": "item",
         "label": "13",
         "paras": [
-          "{{fig:sulemana}} **If it is found in h13**, it talks about chieftency titles, high rank or position in a company, it also talks about leadership in a family or workplace, it also talks about an offer from a chief or high rank person."
+          "{{fig:sulemana}} **If it is found in h13**, it talks about chieftaincy titles, high rank or position in a company, it also talks about leadership in a family or workplace, it also talks about an offer from a chief or high rank person."
         ]
       },
       {
         "t": "item",
         "label": "14",
         "paras": [
-          "{{fig:sulemana}} **If it is found in h14**, it talks about strong ankard (spell) or blockage in one's life, it talks about work or relationship, it also talks about court case over inheritance or properties, it also talks about chieftency desputes, work interview or money."
+          "{{fig:sulemana}} **If it is found in h14**, it talks about strong ankard (spell) or blockage in one's life, it talks about work or relationship, it also talks about court case over inheritance or properties, it also talks about chieftaincy disputes, work interview or money."
         ]
       },
       {
         "t": "item",
         "label": "15",
         "paras": [
-          "{{fig:sulemana}} **If it is found in h15**, it talks about pregenancy or child-birth, it talks about how to get money to solve certain problems, he/she will get money to solve the problems but it takes a lot of time. This normally get him/her thinking a lot."
+          "{{fig:sulemana}} **If it is found in h15**, it talks about pregnancy or child-birth, it talks about how to get money to solve certain problems, he/she will get money to solve the problems but it takes a lot of time. This normally get him/her thinking a lot."
         ]
       },
       {
         "t": "item",
         "label": "16",
         "paras": [
-          "{{fig:sulemana}} **If it is found in h16**, it talks about how great someone is or in future he/she will be great, it talks about a group of people that went to travel, it talks about chieftency titles that many people will be fighting for that will bring a lot enemity in the family or town,"
+          "{{fig:sulemana}} **If it is found in h16**, it talks about how great someone is or in future he/she will be great, it talks about a group of people that went to travel, it talks about chieftaincy titles that many people will be fighting for that will bring a lot enmity in the family or town,"
         ]
       }
     ]
@@ -1852,7 +1853,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "2",
         "paras": [
-          "{{fig:ali}} **If it is found in h2**, it talks about the enemity in your life because of your money or success, it talks about expectations about money or work, it talks about a good stranger that will visit you."
+          "{{fig:ali}} **If it is found in h2**, it talks about the enmity in your life because of your money or success, it talks about expectations about money or work, it talks about a good stranger that will visit you."
         ]
       },
       {
@@ -1908,7 +1909,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "10",
         "paras": [
-          "{{fig:ali}} **If it is found in h10**, it talks about an expectation of chieftency title, work/job or a particula rank in a workplace which one may not get it. It talks about a fight that someone is planning against you the querent, it is not a good fight at all, try to avoid it."
+          "{{fig:ali}} **If it is found in h10**, it talks about an expectation of chieftaincy title, work/job or a particular rank in a workplace which one may not get it. It talks about a fight that someone is planning against you the querent, it is not a good fight at all, try to avoid it."
         ]
       },
       {
@@ -1922,7 +1923,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "12",
         "paras": [
-          "{{fig:ali}} **If it is found in h12**, it talks about an enemity that you are aware of already, it is normally a man that is trying to harm you but it will go back to the person in shaa Allahu. It also talks about the lost of something within the room or house that you may see it again."
+          "{{fig:ali}} **If it is found in h12**, it talks about an enmity that you are aware of already, it is normally a man that is trying to harm you but it will go back to the person in shaa Allahu. It also talks about the lost of something within the room or house that you may see it again."
         ]
       },
       {
@@ -1969,7 +1970,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "{{fig:nuhu}} **If it is found in h1**, it talks about female enemity that is not good at all but you will over her if you are prayerful. It is normally from your family. Do the sadaka of a red goat or red sheep. It also talks about a relationship that is not good for you, it also talks about a sickness that will start from the head to whole body."
+          "{{fig:nuhu}} **If it is found in h1**, it talks about female enmity that is not good at all but you will over her if you are prayerful. It is normally from your family. Do the sadaka of a red goat or red sheep. It also talks about a relationship that is not good for you, it also talks about a sickness that will start from the head to whole body."
         ]
       },
       {
@@ -1983,14 +1984,14 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "3",
         "paras": [
-          "{{fig:nuhu}} **If it is found in h3**, it talks about an enemity that is yet to come, it talks about a colored lady that will come to you soon and complain about money or relationship. This could be a phone call or a text message."
+          "{{fig:nuhu}} **If it is found in h3**, it talks about an enmity that is yet to come, it talks about a colored lady that will come to you soon and complain about money or relationship. This could be a phone call or a text message."
         ]
       },
       {
         "t": "item",
         "label": "4",
         "paras": [
-          "{{fig:nuhu}} **If it is found in h4**, it talks about enemity caused by inheritance or properties. It also talks about the death of the querent mother."
+          "{{fig:nuhu}} **If it is found in h4**, it talks about enmity caused by inheritance or properties. It also talks about the death of the querent mother."
         ]
       },
       {
@@ -2004,7 +2005,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "6",
         "paras": [
-          "{{fig:nuhu}} **If it is found in h6**, it talks about an enemity sickness that is very serious and may claim the life of the person. It also talks about a funeral of elder in the community. It also talks about something that got missing that will be found again."
+          "{{fig:nuhu}} **If it is found in h6**, it talks about an enmity sickness that is very serious and may claim the life of the person. It also talks about a funeral of elder in the community. It also talks about something that got missing that will be found again."
         ]
       },
       {
@@ -2032,7 +2033,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "10",
         "paras": [
-          "{{fig:nuhu}} **If it is found in h10**, it talks about leadership or chieftency titles. You may get it but it might not benefit it or enjoy it. There will be enemity all over you that might destroy you."
+          "{{fig:nuhu}} **If it is found in h10**, it talks about leadership or chieftaincy titles. You may get it but it might not benefit it or enjoy it. There will be enmity all over you that might destroy you."
         ]
       },
       {
@@ -2046,28 +2047,28 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "12",
         "paras": [
-          "{{fig:nuhu}} **If it is found in h12**, it talks about an enemity that can not harm you, you will always over-come it. It also talks about hatred and jealousy because your success."
+          "{{fig:nuhu}} **If it is found in h12**, it talks about an enmity that can not harm you, you will always over-come it. It also talks about hatred and jealousy because your success."
         ]
       },
       {
         "t": "item",
         "label": "13",
         "paras": [
-          "{{fig:nuhu}} **If it is found in h13**, it talks about urinating problem, manhood sickness or womanhood been swallowed. It also talks about how rich and wealthy one will be in future. It also talks about fear of enemity in your family that people talks about."
+          "{{fig:nuhu}} **If it is found in h13**, it talks about urinating problem, manhood sickness or womanhood been swallowed. It also talks about how rich and wealthy one will be in future. It also talks about fear of enmity in your family that people talks about."
         ]
       },
       {
         "t": "item",
         "label": "14",
         "paras": [
-          "{{fig:nuhu}} **If it is found in h14**, it talks about ancestoral or family enemity, the enemity has been there for centuries which affect every generation in the family. It also talks about a good gift that will be giving to you soon."
+          "{{fig:nuhu}} **If it is found in h14**, it talks about ancestral or family enmity, the enmity has been there for centuries which affect every generation in the family. It also talks about a good gift that will be giving to you soon."
         ]
       },
       {
         "t": "item",
         "label": "15",
         "paras": [
-          "{{fig:nuhu}} **If it is found in h15**, it talks about a female stranger that will visit you soon. It also talks about love relationship between lovers. It also talks about scaling of 2 things or weighing of an enemity in your life."
+          "{{fig:nuhu}} **If it is found in h15**, it talks about a female stranger that will visit you soon. It also talks about love relationship between lovers. It also talks about scaling of 2 things or weighing of an enmity in your life."
         ]
       },
       {
@@ -2121,7 +2122,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "5",
         "paras": [
-          "{{fig:hassan-hussein}} **If it is found in h5**, it talks about pregnancy problems, she suffers stomach pain, vomiting, lost of appitite for food, it also talks about difficulties in labour. most of the time it leads to operation and a lot of money spending."
+          "{{fig:hassan-hussein}} **If it is found in h5**, it talks about pregnancy problems, she suffers stomach pain, vomiting, lost of appetite for food, it also talks about difficulties in labour. most of the time it leads to operation and a lot of money spending."
         ]
       },
       {
@@ -2135,7 +2136,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "7",
         "paras": [
-          "{{fig:hassan-hussein}} **If it is found in h7**, it talks about relationship or marriage problems. It talks about a relationship that is not good at all, they are not compatible for marriage and can not be together. Even if they marry they will divorce in future. There is always voilence from the lady side.",
+          "{{fig:hassan-hussein}} **If it is found in h7**, it talks about relationship or marriage problems. It talks about a relationship that is not good at all, they are not compatible for marriage and can not be together. Even if they marry they will divorce in future. There is always violence from the lady side.",
           "It also talks about jinni spirit or spiritual marriage that is stopping the querent from getting married."
         ]
       },
@@ -2157,7 +2158,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "10",
         "paras": [
-          "{{fig:hassan-hussein}} **If it is found in h10**, it talk about leadership or chieftency title that is not good for you to accept it or go for it. It talks about stolen items that will not be brought back. It also talks about difficulties in getting a job or financial problems."
+          "{{fig:hassan-hussein}} **If it is found in h10**, it talk about leadership or chieftaincy title that is not good for you to accept it or go for it. It talks about stolen items that will not be brought back. It also talks about difficulties in getting a job or financial problems."
         ]
       },
       {
@@ -2171,14 +2172,14 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "12",
         "paras": [
-          "{{fig:hassan-hussein}} **If it is found in h12**, it talks about serious enemity in your life. It also talks about one that has or will have a kid that will be stealing. It also talks about your workers or people you are working that are stealing or cheating you."
+          "{{fig:hassan-hussein}} **If it is found in h12**, it talks about serious enmity in your life. It also talks about one that has or will have a kid that will be stealing. It also talks about your workers or people you are working that are stealing or cheating you."
         ]
       },
       {
         "t": "item",
         "label": "13",
         "paras": [
-          "{{fig:hassan-hussein}} **If it is found in h13**, it talks about an expectations that usually don't come early. It also talks about spiritual marrige or jinni spirits that is making it difficult for him/her to get a stable relationship or marriage."
+          "{{fig:hassan-hussein}} **If it is found in h13**, it talks about an expectations that usually don't come early. It also talks about spiritual marriage or jinni spirits that is making it difficult for him/her to get a stable relationship or marriage."
         ]
       },
       {
@@ -2217,14 +2218,14 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "{{fig:yunus}} **If Yunus is found in h1**, it talks about financial problems in one's life. It also talks about enemnity sickness caused by a lady. It also talks about the querent having constant headache. It talks about a rich stranger that will soon visit you the geomancer."
+          "{{fig:yunus}} **If Yunus is found in h1**, it talks about financial problems in one's life. It also talks about enmity sickness caused by a lady. It also talks about the querent having constant headache. It talks about a rich stranger that will soon visit you the geomancer."
         ]
       },
       {
         "t": "item",
         "label": "2",
         "paras": [
-          "{{fig:yunus}} **If it is found in h2**, it talks about you the geomancer that you will soon get money though it won't be enough to solve most of your problems, it also talks about financial instability. it also talks about depts that some one is owing you but refuse to pay."
+          "{{fig:yunus}} **If it is found in h2**, it talks about you the geomancer that you will soon get money though it won't be enough to solve most of your problems, it also talks about financial instability. it also talks about debts that some one is owing you but refuse to pay."
         ]
       },
       {
@@ -2259,7 +2260,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "7",
         "paras": [
-          "{{fig:yunus}} **If it is found in h7**, it talks about a relationship or marriage that is good but child-birth is always the problems that might seperate them if care is not taken. The problem is normally natural from the lady."
+          "{{fig:yunus}} **If it is found in h7**, it talks about a relationship or marriage that is good but child-birth is always the problems that might separate them if care is not taken. The problem is normally natural from the lady."
         ]
       },
       {
@@ -2280,7 +2281,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "10",
         "paras": [
-          "{{fig:yunus}} **If it is found in h10**, it talks about chieftency title or a high position in a company that you want but it will be difficult to achieve it. It also talks about leadership or a position you are, that doesn't benefit you or you don't get anything from it but people normally think that you are enjoying it."
+          "{{fig:yunus}} **If it is found in h10**, it talks about chieftaincy title or a high position in a company that you want but it will be difficult to achieve it. It also talks about leadership or a position you are, that doesn't benefit you or you don't get anything from it but people normally think that you are enjoying it."
         ]
       },
       {
@@ -2294,7 +2295,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "12",
         "paras": [
-          "{{fig:yunus}} **If it is found in h12**, it talks about female enemnity in your life, out of jealousy and envieness she tries to destroy you but she won't succeed in shaa Allahu."
+          "{{fig:yunus}} **If it is found in h12**, it talks about female enmity in your life, out of jealousy and envieness she tries to destroy you but she won't succeed in shaa Allahu."
         ]
       },
       {
@@ -2308,7 +2309,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "14",
         "paras": [
-          "{{fig:yunus}} **If it is found in h14**, it talks about a boring relationship that may not lead to marriage. It also talks about knowledge and wisdom that one has but may not be benefiting from them due to enemnity from the family."
+          "{{fig:yunus}} **If it is found in h14**, it talks about a boring relationship that may not lead to marriage. It also talks about knowledge and wisdom that one has but may not be benefiting from them due to enmity from the family."
         ]
       },
       {
@@ -2321,7 +2322,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "16",
         "paras": [
-          "{{fig:yunus}} **If it is found in h16**, it talks about a visitor that may come in the evening. It also talks about the changing of one's destiny from good to bad due to enemnity. It also talks about rejections and denials from the family and friends."
+          "{{fig:yunus}} **If it is found in h16**, it talks about a visitor that may come in the evening. It also talks about the changing of one's destiny from good to bad due to enmity. It also talks about rejections and denials from the family and friends."
         ]
       }
     ]
@@ -2340,7 +2341,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "{{fig:usman}} **If it is found in h1**, it talks about how great one is or in future how great he/she will be. It talks about how acurate a chart is. It also talks about good news."
+          "{{fig:usman}} **If it is found in h1**, it talks about how great one is or in future how great he/she will be. It talks about how accurate a chart is. It also talks about good news."
         ]
       },
       {
@@ -2362,7 +2363,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "label": "4",
         "paras": [
           "{{fig:usman}} **If it is found in h4**, it talks about how successful one will be through inheritance/properties.",
-          "It also talks about the death of a slave, servant or your worker or someone you are working with. It also talks about child birth or pregnancy. It also talks about how one will have wisdom, knowledge or inteligence in future."
+          "It also talks about the death of a slave, servant or your worker or someone you are working with. It also talks about child birth or pregnancy. It also talks about how one will have wisdom, knowledge or intelligence in future."
         ]
       },
       {
@@ -2383,7 +2384,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "7",
         "paras": [
-          "{{fig:usman}} **If it is found in h7**, it talks about a relationship that is very good. There is normally much love between them. It also talks about double dating. The querent sometimes have 2 or more patners and don't know the one to choose because they are all good."
+          "{{fig:usman}} **If it is found in h7**, it talks about a relationship that is very good. There is normally much love between them. It also talks about double dating. The querent sometimes have 2 or more partners and don't know the one to choose because they are all good."
         ]
       },
       {
@@ -2418,14 +2419,14 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "12",
         "paras": [
-          "{{fig:usman}} **If it is found in h12**, it talks about an enemnity that is on you but in shaa Allahu you will overcome it. Do the sadaka of a sheep that has it's neck to be colored or brown, recite Kur'an or Yasin with the sheep, don't take the meat of animal."
+          "{{fig:usman}} **If it is found in h12**, it talks about an enmity that is on you but in shaa Allahu you will overcome it. Do the sadaka of a sheep that has it's neck to be colored or brown, recite Kur'an or Yasin with the sheep, don't take the meat of animal."
         ]
       },
       {
         "t": "item",
         "label": "13",
         "paras": [
-          "{{fig:usman}} **If it is found in h13**, it talks about an elderly person that is not recorgnized in the community. It talks about a well recorgnized person that will be visiting you soon."
+          "{{fig:usman}} **If it is found in h13**, it talks about an elderly person that is not recognized in the community. It talks about a well recognized person that will be visiting you soon."
         ]
       },
       {
@@ -2446,7 +2447,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "16",
         "paras": [
-          "{{fig:usman}} **If it is found in h16**, it talks about business that one wants to do or he/she is doing it but wants to make officiel to the public. The business will be boring at the starting point until sometime it will rise up. It also talks about how bright one future is."
+          "{{fig:usman}} **If it is found in h16**, it talks about business that one wants to do or he/she is doing it but wants to make official to the public. The business will be boring at the starting point until sometime it will rise up. It also talks about how bright one future is."
         ]
       }
     ]
@@ -2480,7 +2481,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "label": "3",
         "paras": [
           "{{fig:musah}} **If it is found in h3**, it talks about a relationship that may not lead to marriage but they may have a child together.",
-          "The relationship is not good for you the querent. It talks about enemnity from family and friends because of your success."
+          "The relationship is not good for you the querent. It talks about enmity from family and friends because of your success."
         ]
       },
       {
@@ -2528,14 +2529,14 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "9",
         "paras": [
-          "{{fig:musah}} **If it is found in h9**, it talks about a group of people that went to travel together to watch games, excursion, for religious purposes etc. It also talks about travelings that involves little surffering in it. Do the sadaka of fresh animal meat before you embark on that journey."
+          "{{fig:musah}} **If it is found in h9**, it talks about a group of people that went to travel together to watch games, excursion, for religious purposes etc. It also talks about travelings that involves little suffering in it. Do the sadaka of fresh animal meat before you embark on that journey."
         ]
       },
       {
         "t": "item",
         "label": "10",
         "paras": [
-          "{{fig:musah}} **If it is found in h10**, it talks about chieftoncy/rank or position in a company or a political post that many people are contesting for it. It is not good for the querent. There are a lot of enemies in it. It also talks about a lot strangers that you may get within that period. It also talks about work side enemnity."
+          "{{fig:musah}} **If it is found in h10**, it talks about chieftaincy/rank or position in a company or a political post that many people are contesting for it. It is not good for the querent. There are a lot of enemies in it. It also talks about a lot strangers that you may get within that period. It also talks about work side enmity."
         ]
       },
       {
@@ -2549,7 +2550,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "12",
         "paras": [
-          "{{fig:musah}} **If it is found in h12**, it talks about a lot of enemnity in one's life. It also talks about a lot of promises and fails in one's life. It also talks about envy and jealousy people around you."
+          "{{fig:musah}} **If it is found in h12**, it talks about a lot of enmity in one's life. It also talks about a lot of promises and fails in one's life. It also talks about envy and jealousy people around you."
         ]
       },
       {
@@ -2577,7 +2578,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "16",
         "paras": [
-          "{{fig:musah}} **If it is found in h16**, it talks about a stranger that will visit you at the end of the day or the week. It also talks about how people will run back to you for help after rejecting and running away from you. It also talks about you been the head of a family or a department which will creates a lot enemnity for you at the end."
+          "{{fig:musah}} **If it is found in h16**, it talks about a stranger that will visit you at the end of the day or the week. It also talks about how people will run back to you for help after rejecting and running away from you. It also talks about you been the head of a family or a department which will creates a lot enmity for you at the end."
         ]
       }
     ]
@@ -2631,7 +2632,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
       {
         "t": "p",
         "paras": [
-          "Make your intentions and cast the chart. Pick h3, h7, h11 and h15 and form your new umuhat (mother stars). Cancel the rest of the chart and use the new mother stars to form another chart. Check the water element of the h13, if it is opened or closed. If it is opened then they are not doing anything or they are working on you spiritually but it is not working for them or you are spiritually stronger than them. If it is closed it means they are seriousty working on you to destroy you. It means they will succeed if you don't wake up."
+          "Make your intentions and cast the chart. Pick h3, h7, h11 and h15 and form your new umuhat (mother stars). Cancel the rest of the chart and use the new mother stars to form another chart. Check the water element of the h13, if it is opened or closed. If it is opened then they are not doing anything or they are working on you spiritually but it is not working for them or you are spiritually stronger than them. If it is closed it means they are seriously working on you to destroy you. It means they will succeed if you don't wake up."
         ]
       }
     ]
@@ -2727,7 +2728,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "3",
         "paras": [
-          "One can do it as much or as many times as he/she wishes since enemnity can come at anytime. You can do it weekly, monthly, daily etc."
+          "One can do it as much or as many times as he/she wishes since enmity can come at anytime. You can do it weekly, monthly, daily etc."
         ]
       }
     ]

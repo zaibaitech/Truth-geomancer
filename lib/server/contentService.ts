@@ -16,8 +16,10 @@ import { createHash } from 'node:crypto';
 import { BOOKS, getBookById, type Book } from '@/content/books';
 import { KM_CHAPTER_META, type KmChapterMeta } from '@/content/manuscripts/kanzulMikbanMeta';
 import { MASTER_CHAPTER_META, type MasterChapterMeta } from '@/content/manuscripts/masterOfGeomancyMeta';
+import { MASTER_VOL2_CHAPTER_META, VOL2_BOOK_ID, type MasterVol2ChapterMeta } from '@/content/manuscripts/masterOfGeomancyVol2Meta';
 import { KM_CHAPTERS, type KmChapter } from './content/kanzulMikban';
 import { CHAPTERS as MASTER_CHAPTERS, DEDICATION, INTRODUCTION, type Chapter as MasterChapter } from './content/masterOfGeomancy';
+import { VOL2_CHAPTERS, VOL2_EDITION_NOTE, VOL2_KEY_INTRO, type Vol2Chapter } from './content/masterOfGeomancyVol2';
 import { canAccessForUser } from './accessService';
 import type { Db } from './db';
 
@@ -34,9 +36,10 @@ export function listAllBooks(): Book[] {
 
 /** Public chapter list — id, number, title (Master also carries `kind`).
  * Never includes chapter/paragraph body text. Safe for any caller. */
-export function listBookChapters(bookId: string): (KmChapterMeta | MasterChapterMeta)[] {
+export function listBookChapters(bookId: string): (KmChapterMeta | MasterChapterMeta | MasterVol2ChapterMeta)[] {
   if (bookId === 'kanzul-mikban') return KM_CHAPTER_META;
   if (bookId === 'master-of-geomancy-vol-1') return MASTER_CHAPTER_META;
+  if (bookId === VOL2_BOOK_ID) return MASTER_VOL2_CHAPTER_META;
   return [];
 }
 
@@ -45,7 +48,7 @@ export function listBookChapters(bookId: string): (KmChapterMeta | MasterChapter
  * catalogue change (e.g. a book folded into a different product) should
  * only ever need to change this one mapping, not every call site. */
 function productIdForBook(bookId: string): string | null {
-  if (bookId === 'kanzul-mikban' || bookId === 'master-of-geomancy-vol-1') return bookId;
+  if (bookId === 'kanzul-mikban' || bookId === 'master-of-geomancy-vol-1' || bookId === VOL2_BOOK_ID) return bookId;
   return null;
 }
 
@@ -86,6 +89,13 @@ export async function getChapterForUser(db: Db, userId: string, bookId: string, 
     return { ok: true, bookId, chapterId, chapter };
   }
 
+  if (bookId === VOL2_BOOK_ID) {
+    const chapter = VOL2_CHAPTERS.find((c) => c.id === chapterId);
+    if (!chapter) return { ok: false, reason: 'unknown-chapter' };
+    if (!(await canAccessForUser(db, userId, { kind: 'book', bookId }))) return { ok: false, reason: 'unauthorized' };
+    return { ok: true, bookId, chapterId, chapter };
+  }
+
   return { ok: false, reason: 'unknown-book' };
 }
 
@@ -105,6 +115,7 @@ function contentVersion(data: unknown): string {
 
 const KANZUL_CONTENT_VERSION = contentVersion(KM_CHAPTERS);
 const MASTER_CONTENT_VERSION = contentVersion({ DEDICATION, INTRODUCTION, MASTER_CHAPTERS });
+const MASTER_VOL2_CONTENT_VERSION = contentVersion({ VOL2_KEY_INTRO, VOL2_EDITION_NOTE, VOL2_CHAPTERS });
 
 export type BookOfflineContentResult =
   | {
@@ -115,7 +126,10 @@ export type BookOfflineContentResult =
       dedication?: string;
       introductionTitle?: string;
       introduction?: string[];
-      chapters: KmChapter[] | MasterChapter[];
+      chapters: KmChapter[] | MasterChapter[] | Vol2Chapter[];
+      /** Volume 2 only: the figure key's introduction and the edition note. */
+      keyIntro?: string;
+      editionNote?: string;
     }
   | { ok: false; reason: 'unknown-book' | 'unauthorized' };
 
@@ -133,6 +147,17 @@ export async function getBookContentForUser(db: Db, userId: string, bookId: stri
 
   if (bookId === 'kanzul-mikban') {
     return { ok: true, bookId, contentVersion: KANZUL_CONTENT_VERSION, chapters: KM_CHAPTERS };
+  }
+
+  if (bookId === VOL2_BOOK_ID) {
+    return {
+      ok: true,
+      bookId,
+      contentVersion: MASTER_VOL2_CONTENT_VERSION,
+      keyIntro: VOL2_KEY_INTRO,
+      editionNote: VOL2_EDITION_NOTE,
+      chapters: VOL2_CHAPTERS,
+    };
   }
 
   // bookId === 'master-of-geomancy-vol-1'

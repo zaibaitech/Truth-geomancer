@@ -19,6 +19,8 @@ import { CATEGORIES, INTENTIONS } from '@/content/intentions';
 import { ELEMENT_LABEL, STARS } from '@/content/stars';
 import { KM_CHAPTER_META } from '@/content/manuscripts/kanzulMikbanMeta';
 import * as MasterMeta from '@/content/manuscripts/masterOfGeomancyMeta';
+import { MASTER_VOL2_CHAPTER_META, VOL2_BOOK_SUBTITLE, VOL2_KEY_TITLE } from '@/content/manuscripts/masterOfGeomancyVol2Meta';
+import { VOL2_SAMPLE_CHAPTER } from '@/content/public/masterVol2Sample';
 import * as ChapterOneDiagrams from '@/content/manuscripts/chapterOneDiagrams';
 import { HOUSES } from '@/lib/raml/houses';
 import { QUESTION_REGISTRY_META } from '@/lib/raml/questionRegistryMeta';
@@ -90,11 +92,28 @@ export const FREE_MATERIALS: FreeMaterial[] = [
     strings: () => [
       ...KM_CHAPTER_META.map((c) => c.title),
       ...MasterMeta.MASTER_CHAPTER_META.map((c) => c.title),
+      // Volume 2 (shown once the book is released): chapter titles and the figure-key heading, no chapter text.
+      ...MASTER_VOL2_CHAPTER_META.map((c) => c.title),
+      VOL2_BOOK_SUBTITLE,
+      VOL2_KEY_TITLE,
       MasterMeta.BOOK_TITLE,
       MasterMeta.BOOK_SUBTITLE,
       MasterMeta.DEDICATION_TITLE,
       MasterMeta.INTRODUCTION_TITLE,
     ],
+  },
+  {
+    id: 'master-vol2-free-sample-chapter',
+    title: 'The Master of Geomancy, Vol. 2: Chapter One (free sample)',
+    access: 'public',
+    routes: ['/preview/master-of-geomancy-vol-2'],
+    sources: [{ file: 'content/public/masterVol2Sample.ts', exports: ['VOL2_SAMPLE_CHAPTER'] }],
+    notes:
+      'One short chapter shown open and repeatable, as the free sample for Volume 2. The route is a 404 until Volume 2 is released. ' +
+      'The same chapter is also in the paid server content; lib/server/masterVol2Sample.test.ts keeps the two identical.',
+    needsAuthorConfirmation:
+      'The owner chose "one free chapter" for Volume 2 and left the chapter to us; Chapter One was proposed. Confirm that this chapter may be public.',
+    strings: () => [VOL2_SAMPLE_CHAPTER.title, ...VOL2_SAMPLE_CHAPTER.blocks.flatMap((b) => b.paras.flatMap((p) => p.split(/\{\{fig:[a-z-]+\}\}/).map((x) => x.trim()).filter(Boolean)))],
   },
   {
     id: 'master-free-preview-counting-method',
@@ -209,6 +228,7 @@ export const FREE_ROUTES: { path: string; what: string; source: string }[] = [
   { path: '/more', what: 'Menu', source: 'app/more/page.tsx' },
   { path: '/preview/kanzul-mikban', what: 'One free Kanzul preview (Ch. 146), one use per identity (robots-disallowed)', source: 'app/preview/kanzul-mikban/page.tsx' },
   { path: '/preview/master-of-geomancy-vol-1', what: 'One free Master preview (Counting Method), one use per identity (robots-disallowed)', source: 'app/preview/master-of-geomancy-vol-1/page.tsx' },
+  { path: '/preview/master-of-geomancy-vol-2', what: 'Free sample chapter of Volume 2 (Chapter One), open and repeatable; 404 until Volume 2 is released (robots-disallowed)', source: 'app/preview/master-of-geomancy-vol-2/page.tsx' },
   { path: '/learn', what: 'Learning hub (SEO Phase 1): links to the free basics, the free cast and the books', source: 'app/learn/page.tsx' },
   { path: '/learn/ilm-al-raml', what: 'What is Ilm al-Raml? Short introduction (general history + how a chart is built)', source: 'app/learn/ilm-al-raml/page.tsx' },
   { path: '/learn/glossary', what: 'Glossary of key terms (figure, house, Mothers, Judge, querent)', source: 'app/learn/glossary/page.tsx' },

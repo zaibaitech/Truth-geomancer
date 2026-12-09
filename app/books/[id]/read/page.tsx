@@ -55,6 +55,9 @@ import {
 import { KANZUL_ENTRIES_CONTINUED_IN_NEXT_ENTRY } from "@/lib/raml/kanzulStarText";
 import { SOURCE_INCOMPLETE_NOTICE, cleanSourceText } from "@/lib/raml/customerText";
 import { CHAPTERS, DEDICATION, INTRODUCTION } from "@/lib/server/content/masterOfGeomancy";
+import { VOL2_CHAPTERS, VOL2_EDITION_NOTE, VOL2_KEY_INTRO } from "@/lib/server/content/masterOfGeomancyVol2";
+import { VOL2_BOOK_ID, VOL2_KEY_TITLE } from "@/content/manuscripts/masterOfGeomancyVol2Meta";
+import { Vol2ChapterBody, Vol2FigureKey } from "@/components/books/MasterVol2Body";
 
 const ELEMENTS: Element[] = ["fire", "air", "water", "sand"];
 
@@ -183,7 +186,36 @@ export default async function BookReaderPage({ params }: { params: { id: string 
         watermarkText={`TRUTH GEOMANCER · ${book.title.toUpperCase()}`}
       >
         <div className="px-4 py-5">
-          {book.id === "kanzul-mikban"
+          {book.id === VOL2_BOOK_ID
+            ? [
+                <section key="figure-key" id="figure-key" className="scroll-mt-16">
+                  <OpeningPage eyebrow="Opening" title={VOL2_KEY_TITLE} />
+                  <div className="mt-4">
+                    <Vol2FigureKey intro={VOL2_KEY_INTRO} />
+                  </div>
+                </section>,
+                ...VOL2_CHAPTERS.map((chapter) => (
+                  <section key={chapter.id} id={chapter.id} className="scroll-mt-16">
+                    <div className="mt-12 border-t border-sand/10 pt-8">
+                      <p className="type-label uppercase tracking-widest text-sand/65">{chapter.label}</p>
+                      <div className="flex items-start gap-3">
+                        <h2 className="min-w-0 flex-1 font-logo text-xl leading-snug text-sand-light">{chapter.title}</h2>
+                        {chapter.figure ? (
+                          <FigureGlyph pattern={STARS.find((s) => s.id === chapter.figure)?.pattern ?? [1, 1, 1, 1]} size="sm" />
+                        ) : null}
+                      </div>
+                      <p className="mt-1 type-meta italic text-sand/65">Manuscript page {chapter.manuscriptPage}</p>
+                    </div>
+                    <div className="mt-4">
+                      <Vol2ChapterBody blocks={chapter.blocks} />
+                    </div>
+                  </section>
+                )),
+                <p key="edition-note" className="mt-12 border-t border-sand/10 pt-6 type-evidence italic text-sand/65">
+                  {VOL2_EDITION_NOTE}
+                </p>,
+              ]
+            : book.id === "kanzul-mikban"
             ? [
                 <KanzulTitlePage key="title-page" {...KM_TITLE_PAGE} />,
                 <KanzulFrontMatterSections

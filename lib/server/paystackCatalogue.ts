@@ -28,6 +28,7 @@ function ghs(amount: number): PaystackPrice {
 
 const PRICES: Record<string, PaystackPrice> = {
   'master-of-geomancy-vol-1': ghs(120),
+  'master-of-geomancy-vol-2': ghs(200),
   'kanzul-mikban': ghs(180),
   'complete-geomancy-library': ghs(250),
 };

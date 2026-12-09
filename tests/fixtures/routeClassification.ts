@@ -30,6 +30,7 @@ export const ROUTE_CLASSIFICATION: Record<string, RouteClass> = {
   'app/notifications/page.tsx': 'public',
   'app/preview/kanzul-mikban/page.tsx': 'public',
   'app/preview/master-of-geomancy-vol-1/page.tsx': 'public',
+  'app/preview/master-of-geomancy-vol-2/page.tsx': 'public',
   // Public SEO learning pages (Phase 1). Held to the reserved-directory and
   // zero-tolerance rules, and checked by tests/guards/seoPages.test.tsx.
   'app/learn/page.tsx': 'public',

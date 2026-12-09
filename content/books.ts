@@ -12,9 +12,17 @@ export interface Book {
   coverFrom: string;
   coverTo: string;
   chapterCount: number;
+  /** false = not yet released: the book is left out of BOOKS (library, search, sitemap, admin, purchase)
+   * and getBookById() returns undefined, so every /books/<id> route 404s. Default true. */
+  released?: boolean;
 }
 
-export const BOOKS: Book[] = [
+/** THE release switch for The Master of Geomancy, Vol. 2. While false the book and its product are
+ * hidden everywhere and nothing can be bought, read or granted. Flipping it to true is the one edit
+ * that releases the book (the product's `active` flag follows it in lib/access/products.ts). */
+export const MASTER_VOL2_RELEASED = false;
+
+const ALL_BOOKS: Book[] = [
   {
     id: 'master-of-geomancy-vol-1',
     title: 'The Master of Geomancy',
@@ -43,7 +51,25 @@ export const BOOKS: Book[] = [
     coverTo: '#1f1610',
     chapterCount: 153,
   },
+  {
+    id: 'master-of-geomancy-vol-2',
+    title: 'The Master of Geomancy',
+    subtitle: 'Volume 2',
+    author: 'Sheikh Abdul Basit Bayan',
+    description:
+      'Volume I taught how to cast the chart. Volume II teaches how to read it: how to test the accuracy of a chart, uncover the sirri saael (the secret of the querent), read the stars that follow one another, and the meaning of every star in every one of the sixteen houses. It closes with methods for answering many querents from a single chart, for knowing when enemies are working against you, and for returning their harm to its sender.',
+    priceDisplay: 'In your library',
+    status: 'readable',
+    coverImage: '/covers/master-of-geomancy-vol-2.jpg',
+    coverFrom: '#4a1f14',
+    coverTo: '#140a08',
+    chapterCount: 27,
+    released: MASTER_VOL2_RELEASED,
+  },
 ];
+
+/** The books the app shows and serves. Unreleased books are not in this list. */
+export const BOOKS: Book[] = ALL_BOOKS.filter((book) => book.released !== false);
 
 export function getBookById(id: string): Book | undefined {
   return BOOKS.find((b) => b.id === id);

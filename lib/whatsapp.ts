@@ -43,8 +43,10 @@ export function buildProductContactMessage(product: { name: string }): string {
   return `Hi, I'd like to ask about "${product.name}" on Truth Geomancer.`;
 }
 
-export function buildBookContactMessage(book: { title: string }): string {
-  return `Hi, I have a question about "${book.title}" on Truth Geomancer.`;
+export function buildBookContactMessage(book: { title: string; subtitle?: string }): string {
+  // "The Master of Geomancy" is the title of two volumes, so the volume is named when there is one.
+  const name = book.subtitle && /^Volume \d/.test(book.subtitle) ? `${book.title}, ${book.subtitle}` : book.title;
+  return `Hi, I have a question about "${name}" on Truth Geomancer.`;
 }
 
 export function buildPaymentHelpMessage(product: { name: string }): string {

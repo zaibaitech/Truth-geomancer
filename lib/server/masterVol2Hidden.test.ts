@@ -15,6 +15,7 @@ import sitemap from '@/app/sitemap';
 
 const VOL2 = 'master-of-geomancy-vol-2';
 const hidden = describe.skipIf(MASTER_VOL2_RELEASED);
+const released = describe.skipIf(!MASTER_VOL2_RELEASED);
 
 let db: Db;
 afterEach(async () => {
@@ -54,6 +55,24 @@ hidden('Volume 2 is hidden until released', () => {
     await grantEntitlement(db, user, MASTER_PRODUCT.id, 'manual-payment');
     await grantEntitlement(db, user, COMPLETE_LIBRARY_PRODUCT.id, 'manual-payment');
     expect(await getChapterForUser(db, user, VOL2, 'accuracy-of-a-chart')).toEqual({ ok: false, reason: 'unauthorized' });
+  });
+});
+
+released('Volume 2 is live once released', () => {
+  it('is in the book list, lookups, chapter list, search entries and sitemap', () => {
+    expect(BOOKS.map((b) => b.id)).toContain(VOL2);
+    expect(getBookById(VOL2)?.subtitle).toBe('Volume 2');
+    expect(getChapterList(VOL2)).toHaveLength(27);
+    expect(getAllChapterRefs().filter((c) => c.bookId === VOL2)).toHaveLength(27);
+    expect(sitemap().some((e) => e.url.endsWith(`/books/${VOL2}`))).toBe(true);
+  });
+
+  it('has an active, purchasable product that is not in either bundle', () => {
+    expect(MASTER_VOL2_PRODUCT.active).toBe(true);
+    expect(PURCHASABLE_PRODUCTS.map((p) => p.id)).toContain(VOL2);
+    for (const bundle of [COMPLETE_LIBRARY_PRODUCT]) {
+      expect(bundle.entitlementGrants).not.toContainEqual({ kind: 'book', bookId: VOL2 });
+    }
   });
 });
 

@@ -95,6 +95,32 @@ export default async function BookDetailPage({ params }: { params: { id: string 
           </div>
         ) : null}
 
+        {book.id === 'master-of-geomancy-vol-2' ? (
+          <div className="mt-4 space-y-2">
+            <h2 className="type-label uppercase tracking-widest text-sand/65">Who it’s for</h2>
+            <p className="type-body leading-relaxed text-sand/70">
+              Students who can already cast a chart and are ready to read one. It follows{' '}
+              <Link href="/books/master-of-geomancy-vol-1" className="text-clay-light underline underline-offset-2">
+                Volume 1
+              </Link>
+              , which teaches how to cast.
+            </p>
+            <h2 className="type-label uppercase tracking-widest text-sand/65">Format</h2>
+            <p className="type-body leading-relaxed text-sand/70">
+              A digital book in {book.chapterCount} chapters, transcribed from the author’s own teaching notebook and read
+              inside the Truth Geomancer app. Owners can also download it for offline reading.
+            </p>
+            <h2 className="type-label uppercase tracking-widest text-sand/65">Free sample</h2>
+            <p className="type-body leading-relaxed text-sand/70">
+              Read one chapter free:{' '}
+              <Link href="/preview/master-of-geomancy-vol-2" className="text-clay-light underline underline-offset-2">
+                The accuracy of a chart
+              </Link>
+              .
+            </p>
+          </div>
+        ) : null}
+
         <div className="mt-4">
           <WhatsAppButton message={buildBookContactMessage(book)} label="Ask about this book" variant="subtle" />
         </div>

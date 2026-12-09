@@ -10,7 +10,7 @@ import { booksCollectionJsonLd, publicPageMetadata } from '@/lib/seo';
 
 export const metadata = publicPageMetadata({
   title: 'Geomancy Books & Manuscripts',
-  description: `The Truth Geomancer library: ${BOOKS.map((b) => b.title).join(' and ')} by ${
+  description: `The Truth Geomancer library: ${BOOKS.map((b) => (BOOKS.some((o) => o !== b && o.title === b.title) ? `${b.title}, ${b.subtitle}` : b.title)).join(', ')} by ${
     BOOKS[0]?.author ?? 'the author'
   }, classical Ilm al-Raml manuscripts to own and read in the app.`,
   path: '/books',
@@ -39,7 +39,7 @@ export default async function BooksPage() {
       <section className="space-y-3 px-4 pb-6">
         <h2 className="font-logo text-lg text-sand-light">Which book should I start with?</h2>
         <p className="type-body leading-relaxed text-sand/70">
-          Both books are by {BOOKS[0]?.author ?? 'the author'} and are read inside the Truth Geomancer app.
+          All the books are by {BOOKS[0]?.author ?? 'the author'} and are read inside the Truth Geomancer app.
         </p>
         <p className="type-body leading-relaxed text-sand/70">
           <Link href="/books/master-of-geomancy-vol-1" className="text-clay-light underline underline-offset-2">
@@ -47,6 +47,13 @@ export default async function BooksPage() {
           </Link>{' '}
           is the place to begin. It is the foundation text: the history of Ilm al-Raml, how to cast a chart by hand,
           and the sixteen figures with their elements.
+        </p>
+        <p className="type-body leading-relaxed text-sand/70">
+          <Link href="/books/master-of-geomancy-vol-2" className="text-clay-light underline underline-offset-2">
+            The Master of Geomancy, Volume 2
+          </Link>{' '}
+          comes next. Volume 1 taught how to cast the chart; Volume 2 teaches how to read it, with the meaning of every
+          star in every one of the sixteen houses.
         </p>
         <p className="type-body leading-relaxed text-sand/70">
           <Link href="/books/kanzul-mikban" className="text-clay-light underline underline-offset-2">
@@ -60,7 +67,7 @@ export default async function BooksPage() {
           <Link href="/learn" className="text-clay-light underline underline-offset-2">
             Ilm al-Raml basics
           </Link>{' '}
-          first. For the current price and how to get access, ask the author on WhatsApp from either book page.
+          first. For the current price and how to get access, ask the author on WhatsApp from any book page.
         </p>
       </section>
     </div>

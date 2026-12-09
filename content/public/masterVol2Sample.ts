@@ -30,28 +30,28 @@ export const VOL2_SAMPLE_CHAPTER: Vol2SampleChapter = {
     {
       "t": "p",
       "paras": [
-        "After casting a chat, the next thing one need to do is to check the accuracy/network of the chat before talking about interpretation of the chat. There are many ways to check this, some are as follows:"
+        "After casting a chart, the next thing one need to do is to check the accuracy/network of the chart before talking about interpretation of the chart. There are many ways to check this, some are as follows:"
       ]
     },
     {
       "t": "item",
       "label": "1",
       "paras": [
-        "After casting the chat, check house 1. If it's a good star, then the chat is accurate."
+        "After casting the chart, check house 1. If it's a good star, then the chart is accurate."
       ]
     },
     {
       "t": "item",
       "label": "2",
       "paras": [
-        "Pick h3, h5, h11 and h15 and add them. If the star is found in the chat, it means the chat is accurate and vice-versa."
+        "Pick h3, h5, h11 and h15 and add them. If the star is found in the chart, it means the chart is accurate and vice-versa."
       ]
     },
     {
       "t": "item",
       "label": "3",
       "paras": [
-        "After casting the chat, check if any star is found in it's own house it means the chat is accurate"
+        "After casting the chart, check if any star is found in it's own house it means the chart is accurate"
       ]
     }
   ]

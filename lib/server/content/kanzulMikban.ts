@@ -1285,7 +1285,7 @@ export const KM_CHAPTERS: KmChapter[] = [
     number: 128,
     title: "If the Thief or the Stolen Thing Is in Town or Out of Town",
     paragraphs: [
-      "After drawing the chart, pick h1 and check if it repeats in the chat as the thief. If it is found in the chart, he/she is still in town. If it is not found in the chart, he/she is gone out of town.",
+      "After drawing the chart, pick h1 and check if it repeats in the chart as the thief. If it is found in the chart, he/she is still in town. If it is not found in the chart, he/she is gone out of town.",
     ],
   },
   {

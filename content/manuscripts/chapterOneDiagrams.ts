@@ -356,7 +356,7 @@ export const CHAPTER_ONE_ADDITION_STEPS: ChartAdditionStep[] =
     };
   });
 
-export const COMPLETE_CHART_INTRO = "So we have the chat as follows:";
+export const COMPLETE_CHART_INTRO = "So we have the chart as follows:";
 
 export interface ChartHouseGroup {
   label: string;

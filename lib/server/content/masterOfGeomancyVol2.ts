@@ -4,8 +4,9 @@
 // lib/server/contentService.ts, after an entitlement check, and by the reader Server Component after
 // the same check. The leak guards (tests/guards) treat this text as protected.
 //
-// Spelling, punctuation and phrasing are the author's own and are kept exactly as transcribed
-// (for example "chat" for "chart", "Ayubba", "Kallah Allahu", "Osman"). Do not correct them here.
+// Spelling, punctuation and phrasing are the author's own and are kept as transcribed (for example "Ayubba",
+// "Kallah Allahu", "Osman"). The one deliberate correction, made at the owner's request, is "chat" -> "chart":
+// the manuscript writes "chat" throughout for the word "chart". Do not otherwise correct the author's wording.
 //
 // Inline figures: "{{fig:<star id>}}" marks a figure drawn in the text. <star id> is a content/stars.ts
 // id, and the reader draws the figure from that public table, so no dot data is stored here.
@@ -35,7 +36,7 @@ export const VOL2_KEY_INTRO =
   "The sixteen stars in the Bazdaaho order set out in Volume 1, read from right to left. Many figures in this volume are drawn without their name written beside them; this key identifies them.";
 
 export const VOL2_EDITION_NOTE =
-  "Transcribed from the author’s handwritten manuscript (136 pages). Spelling and phrasing are the author’s own. Each chapter opening gives the page it starts on in the original manuscript.";
+  "Transcribed from the author’s handwritten manuscript (136 pages). Spelling and phrasing are the author’s own, except that “chat” has been corrected to “chart” throughout. Each chapter opening gives the page it starts on in the original manuscript.";
 
 export const VOL2_CHAPTERS: Vol2Chapter[] = [
   {
@@ -49,28 +50,28 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
       {
         "t": "p",
         "paras": [
-          "After casting a chat, the next thing one need to do is to check the accuracy/network of the chat before talking about interpretation of the chat. There are many ways to check this, some are as follows:"
+          "After casting a chart, the next thing one need to do is to check the accuracy/network of the chart before talking about interpretation of the chart. There are many ways to check this, some are as follows:"
         ]
       },
       {
         "t": "item",
         "label": "1",
         "paras": [
-          "After casting the chat, check house 1. If it's a good star, then the chat is accurate."
+          "After casting the chart, check house 1. If it's a good star, then the chart is accurate."
         ]
       },
       {
         "t": "item",
         "label": "2",
         "paras": [
-          "Pick h3, h5, h11 and h15 and add them. If the star is found in the chat, it means the chat is accurate and vice-versa."
+          "Pick h3, h5, h11 and h15 and add them. If the star is found in the chart, it means the chart is accurate and vice-versa."
         ]
       },
       {
         "t": "item",
         "label": "3",
         "paras": [
-          "After casting the chat, check if any star is found in it's own house it means the chat is accurate"
+          "After casting the chart, check if any star is found in it's own house it means the chart is accurate"
         ]
       }
     ]
@@ -79,63 +80,63 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
     "id": "process-and-skills-of-interpretation",
     "number": 2,
     "label": "Chapter Two",
-    "title": "Process and Skills Involved in Interpretation of a Chat",
+    "title": "Process and Skills Involved in Interpretation of a Chart",
     "kind": "prose",
     "manuscriptPage": 2,
     "blocks": [
       {
         "t": "p",
         "paras": [
-          "To interprete a chat, one need to know the process and skills involved. Some are as follows."
+          "To interprete a chart, one need to know the process and skills involved. Some are as follows."
         ]
       },
       {
         "t": "item",
         "label": "1",
         "paras": [
-          "After casting the chat, check the network/accuracy of the chat. This will help you to know that, there is network between you and the person's life or soul and anything you see and say from the chat will be right."
+          "After casting the chart, check the network/accuracy of the chart. This will help you to know that, there is network between you and the person's life or soul and anything you see and say from the chart will be right."
         ]
       },
       {
         "t": "item",
         "label": "2",
         "paras": [
-          "Confirming your mind if what you are going to say will be right or not, will the querent confirm all or not. After casting the chat, pick h1, h3, h7 and h14 and add them. If the star is found in the chat then anything you say will be right about the querent."
+          "Confirming your mind if what you are going to say will be right or not, will the querent confirm all or not. After casting the chart, pick h1, h3, h7 and h14 and add them. If the star is found in the chart then anything you say will be right about the querent."
         ]
       },
       {
         "t": "item",
         "label": "3",
         "paras": [
-          "Check if the querent is sent by someone. Pick h1, h7, h3 and h14 and add them, after casting the chat, if it's found in the chat, he/she is not sent by anyone but if it's not found in the chat, it means he/she is sent by someone. If he/she is sent, then check if it's male or female. Pick h1 and h5 and add them. If the star is a male star then it's a male and if it's female star too it's female."
+          "Check if the querent is sent by someone. Pick h1, h7, h3 and h14 and add them, after casting the chart, if it's found in the chart, he/she is not sent by anyone but if it's not found in the chart, it means he/she is sent by someone. If he/she is sent, then check if it's male or female. Pick h1 and h5 and add them. If the star is a male star then it's a male and if it's female star too it's female."
         ]
       },
       {
         "t": "item",
         "label": "4",
         "paras": [
-          "Check the Sirri Saael (the secrete of the querent). Check in the chat how many houses are confirming what the Sirri Saael is talking about. This helps you to be more confident in the interpretation. To check the Sirri Saael, pick h1, h5, h9 and h13 and add them. Also, you can add Yussif {{fig:yussif}} to any star found in house one. The star you will get is the Sirri Saael."
+          "Check the Sirri Saael (the secrete of the querent). Check in the chart how many houses are confirming what the Sirri Saael is talking about. This helps you to be more confident in the interpretation. To check the Sirri Saael, pick h1, h5, h9 and h13 and add them. Also, you can add Yussif {{fig:yussif}} to any star found in house one. The star you will get is the Sirri Saael."
         ]
       },
       {
         "t": "item",
         "label": "5",
         "paras": [
-          "Check the consiquence of the chat. After checking the above, also check the h16 if it's a good star his/her future or life will be good but if it's a bad star, he/she needs more prayers. To check the consiquence of a chat, pick h1, h12, h8 and h9 and add them. If it's a good star, it's going to be well and vice-versa."
+          "Check the consiquence of the chart. After checking the above, also check the h16 if it's a good star his/her future or life will be good but if it's a bad star, he/she needs more prayers. To check the consiquence of a chart, pick h1, h12, h8 and h9 and add them. If it's a good star, it's going to be well and vice-versa."
         ]
       },
       {
         "t": "item",
         "label": "6",
         "paras": [
-          "Check the number of good stars in the chat. If they are more than the bad stars, it means the chat will be talking goods things about the querent, and vice-versa."
+          "Check the number of good stars in the chart. If they are more than the bad stars, it means the chart will be talking goods things about the querent, and vice-versa."
         ]
       },
       {
         "t": "item",
         "label": "7",
         "paras": [
-          "In interpretation, it's not a must to get the Sirri Saael. Check in the chat, pick the houses that you understand very well and use them to talk to the querent."
+          "In interpretation, it's not a must to get the Sirri Saael. Check in the chart, pick the houses that you understand very well and use them to talk to the querent."
         ]
       }
     ]
@@ -152,7 +153,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "After casting the chat, pick h9 and h12 and add them.",
+          "After casting the chart, pick h9 and h12 and add them.",
           "If it's a good star, he/she did not come to test you or have bad intentions. If it's middle good star, he/she has doubt about you if you are good enough to help him/her but if it's a bad star, he/she has come to test you to know how active you are in spirits."
         ]
       },
@@ -160,7 +161,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "2",
         "paras": [
-          "After casting the chat, check house (10), if ({{fig:kalla-allahu}}) is found there or ({{fig:ayuba}}) is found in house (11) it means she/he has come to test you."
+          "After casting the chart, check house (10), if ({{fig:kalla-allahu}}) is found there or ({{fig:ayuba}}) is found in house (11) it means she/he has come to test you."
         ]
       },
       {
@@ -231,14 +232,14 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "7",
         "paras": [
-          "If it is Umar {{fig:umar}}, it talks about relationship or marriage problems. It talks about rivalries, envy and jealousy. It talks about theft issues, fight/war or trouble makers. It talks about fear and sadness. It also talks about bleeding in a chat when it repeats twice or thrice in a chat."
+          "If it is Umar {{fig:umar}}, it talks about relationship or marriage problems. It talks about rivalries, envy and jealousy. It talks about theft issues, fight/war or trouble makers. It talks about fear and sadness. It also talks about bleeding in a chart when it repeats twice or thrice in a chart."
         ]
       },
       {
         "t": "item",
         "label": "8",
         "paras": [
-          "If it is Ayubba {{fig:ayuba}}, it talks about death, funerals, heartbreaks and sadness, it talks about the returning of something that has been lost for a long-time. It talks about enemity around you when it repeats in a chat. If it repeats or found in the first 4 houses (Umuhat) or second 4 houses, it means your enemies are closer to you and can easily harm you."
+          "If it is Ayubba {{fig:ayuba}}, it talks about death, funerals, heartbreaks and sadness, it talks about the returning of something that has been lost for a long-time. It talks about enemity around you when it repeats in a chart. If it repeats or found in the first 4 houses (Umuhat) or second 4 houses, it means your enemies are closer to you and can easily harm you."
         ]
       },
       {
@@ -303,14 +304,14 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
     "id": "stars-that-follow-each-other",
     "number": 5,
     "label": "Chapter Five",
-    "title": "Trackers/Stars That Follow Each Other in a Chat",
+    "title": "Trackers/Stars That Follow Each Other in a Chart",
     "kind": "prose",
     "manuscriptPage": 15,
     "blocks": [
       {
         "t": "p",
         "paras": [
-          "When stars follow each other in a chat e.g. {{fig:yussif}} {{fig:yussif}} follow each other in house 5 and house 6, or {{fig:mahadi}} {{fig:mahadi}} following each other in h7 and h8, this has a lot of meaning. Some are as follows:"
+          "When stars follow each other in a chart e.g. {{fig:yussif}} {{fig:yussif}} follow each other in house 5 and house 6, or {{fig:mahadi}} {{fig:mahadi}} following each other in h7 and h8, this has a lot of meaning. Some are as follows:"
         ]
       },
       {
@@ -721,7 +722,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "{{fig:adam}} If Adam is found in h1, it talks about money that's on the way comming to you the querent and the geomancer soon, you get an egg and write the symbol of Adam on the 4 sides of the egg, make your intentions about the money and place the egg on the Adam on h1 in the chat, that is if you are using sand. Later you can pick it and send it to ants hole (baitul namli). In shaa Allah the money will come a lot.",
+          "{{fig:adam}} If Adam is found in h1, it talks about money that's on the way comming to you the querent and the geomancer soon, you get an egg and write the symbol of Adam on the 4 sides of the egg, make your intentions about the money and place the egg on the Adam on h1 in the chart, that is if you are using sand. Later you can pick it and send it to ants hole (baitul namli). In shaa Allah the money will come a lot.",
           "It also talks about someone that is coming to pay your depts he/she is owing you. It talks about a fight that will happen between you and someone, it talks about travelings that involves business or money."
         ]
       },
@@ -2286,7 +2287,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "{{fig:usman}} If it is found in h1, it talks about how great one is or in future how great he/she will be. It talks about how acurate a chat is. It also talks about good news."
+          "{{fig:usman}} If it is found in h1, it talks about how great one is or in future how great he/she will be. It talks about how acurate a chart is. It also talks about good news."
         ]
       },
       {
@@ -2460,7 +2461,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "7",
         "paras": [
-          "{{fig:musah}} If it is found in h7, it talks about a relationship or marriage problems but it is mostly good. It also talks about a fat/huge person in a relationship/marriage. It also talks about animals rearing in a chat."
+          "{{fig:musah}} If it is found in h7, it talks about a relationship or marriage problems but it is mostly good. It also talks about a fat/huge person in a relationship/marriage. It also talks about animals rearing in a chart."
         ]
       },
       {
@@ -2532,7 +2533,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
     "id": "one-chart-many-people",
     "number": 23,
     "label": "Chapter Twenty Three",
-    "title": "If You Want to Use One Chat and Attend to Many People",
+    "title": "If You Want to Use One Chart and Attend to Many People",
     "kind": "prose",
     "manuscriptPage": 129,
     "blocks": [
@@ -2540,14 +2541,14 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "After casting the chat, let the querent choose a star him/herself from the chat even if they are 20 clients, let each one chooses any star he/she wants, use the star as your sirri saael (secret of the querent)."
+          "After casting the chart, let the querent choose a star him/herself from the chart even if they are 20 clients, let each one chooses any star he/she wants, use the star as your sirri saael (secret of the querent)."
         ]
       },
       {
         "t": "item",
         "label": "2",
         "paras": [
-          "After casting the chat, pick h1 fire element, h2 air element, h3 water element and h4 sand element and form a star. Use the star for interpretation. if they are 2,3, or 4, use the same method with h5, h6, h7 and h8 for the second client, use the same method with h9, h10, h11 and h12 for the third person. Then use the same method with h13, h14, h15 and h16 for the forth client but if they are more that 4 people then use method 1 above."
+          "After casting the chart, pick h1 fire element, h2 air element, h3 water element and h4 sand element and form a star. Use the star for interpretation. if they are 2,3, or 4, use the same method with h5, h6, h7 and h8 for the second client, use the same method with h9, h10, h11 and h12 for the third person. Then use the same method with h13, h14, h15 and h16 for the forth client but if they are more that 4 people then use method 1 above."
         ]
       },
       {
@@ -2577,7 +2578,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
       {
         "t": "p",
         "paras": [
-          "Make your intentions and cast the chat. Pick h3, h7, h11 and h15 and form your new umuhat (mother stars). Cancel the rest of the chat and use the new mother stars to form another chat. Check the water element of the h13, if it is opened or closed. If it is opened then they are not doing anything or they are working on you spiritually but it is not working for them or you are spiritually stronger than them. If it is closed it means they are seriousty working on you to destroy you. It means they will succeed if you don't wake up."
+          "Make your intentions and cast the chart. Pick h3, h7, h11 and h15 and form your new umuhat (mother stars). Cancel the rest of the chart and use the new mother stars to form another chart. Check the water element of the h13, if it is opened or closed. If it is opened then they are not doing anything or they are working on you spiritually but it is not working for them or you are spiritually stronger than them. If it is closed it means they are seriousty working on you to destroy you. It means they will succeed if you don't wake up."
         ]
       }
     ]
@@ -2659,7 +2660,7 @@ export const VOL2_CHAPTERS: Vol2Chapter[] = [
         "t": "item",
         "label": "1",
         "paras": [
-          "One have to make that intention before casting the chat, one can not just use any chat made for many intentions or reasons to do it."
+          "One have to make that intention before casting the chart, one can not just use any chart made for many intentions or reasons to do it."
         ]
       },
       {

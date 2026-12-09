@@ -3648,10 +3648,10 @@ renders all sixteen houses from `CHAPTER_ONE_CHART`, grouped by the
 chapter's own existing terminology (`CHART_HOUSE_GROUPS`: Mothers —
 Umuhat, Daughters — Banaat, Nieces, Witnesses, Judge, Reconciler — no new
 terms). It is preceded by the source's own quoted line,
-`COMPLETE_CHART_INTRO`: "So we have the chat as follows:" (reproduced
-exactly as printed — "chat" is the source's own spelling, not corrected,
-since no general typo-correction policy is established for this file and
-the prompt's own fallback is to preserve source wording). Responsive: each
+`COMPLETE_CHART_INTRO`: "So we have the chart as follows:" (the source
+prints "chat" for "chart" throughout; it was first reproduced as printed and
+later corrected to "chart" at the owner's request — a deliberate, owner-approved
+correction of that one word, not a general typo-correction policy). Responsive: each
 group's cards wrap via flexbox rather than a fixed grid, so a two- or
 one-card group (Witnesses, Judge, Reconciler) never stretches oddly at any
 width.

@@ -65,7 +65,8 @@ describe.skipIf(!MASTER_VOL2_RELEASED)('the public pages once Volume 2 is releas
     expect(html).toContain('Not yet unlocked');
     for (const c of VOL2_CHAPTERS) expect(html).toContain(c.title.replace(/&/g, '&amp;'));
     expect(html).toContain('/preview/master-of-geomancy-vol-2');
-    for (const c of VOL2_CHAPTERS) for (const b of c.blocks) for (const p of b.paras) {
+    for (const c of VOL2_CHAPTERS) for (const b of c.blocks) for (const raw of b.paras) {
+      const p = raw.replace(/\*\*/g, '').replace(/\{\{fig:[a-z-]+\}\}\s*/g, '');
       if (p.length > 60) expect(html.includes(p.slice(0, 60))).toBe(false);
     }
   });

@@ -108,7 +108,7 @@ export default function SearchPage() {
           <div className="mt-8 flex flex-col items-center gap-2 text-center">
             <Sparkles size={18} className="text-sand/65" />
             <p className="type-body text-sand/65">
-              Search all the books — 190+ chapters and reading methods — plus all 16 stars.
+              Search all the books — 180+ chapters and reading methods — plus all 16 stars.
             </p>
           </div>
         ) : null}

@@ -63,7 +63,7 @@ const ALL_BOOKS: Book[] = [
     coverImage: '/covers/master-of-geomancy-vol-2.jpg',
     coverFrom: '#4a1f14',
     coverTo: '#140a08',
-    chapterCount: 27,
+    chapterCount: 26,
     released: MASTER_VOL2_RELEASED,
   },
 ];

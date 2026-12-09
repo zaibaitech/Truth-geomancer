@@ -89,7 +89,10 @@ describe('the Volume 2 reader page', () => {
     expect(html).toContain('isn’t in your library yet');
     for (const c of VOL2_CHAPTERS) {
       expect(html).not.toContain(c.title);
-      for (const b of c.blocks) for (const p of b.paras) if (p.length > 40) expect(html.includes(p.slice(0, 40))).toBe(false);
+      for (const b of c.blocks) for (const raw of b.paras) {
+        const p = raw.replace(/\*\*/g, '').replace(/\{\{fig:[a-z-]+\}\}\s*/g, '');
+        if (p.length > 40) expect(html.includes(p.slice(0, 40))).toBe(false);
+      }
     }
   });
 
@@ -112,6 +115,11 @@ describe('the Volume 2 reader page', () => {
       expect(html).toContain(c.title.replace(/&/g, '&amp;'));
     }
     expect(html).toContain('Chapter Twenty Six');
+    // House (1) sits inside Chapter Seven: no second "Chapter Eight" and no raw bold markers
+    expect((html.match(/Chapter Eight(?!een)/g) ?? []).length).toBe(1);
+    expect(html).not.toContain('**');
+    expect(html).toContain('House 15 — no entry: Yussif can never fall in house 15 (the Judge), so the author gives none.');
+    expect(html).toContain('<strong');
     expect(html).toContain('Manuscript page 136');
     expect(html).toContain('Back to Sender in Geomancy');
     expect(html).toContain('If Adam is found in h1');
